@@ -6,4 +6,4 @@
 Install
 
 [How To Install Azure PowerShell Module](https://www.c-sharpcorner.com/article/how-to-install-azure-powershell-module/) <br>
-
+[Instalação do módulo de Gerenciamento de Serviços do Azure PowerShell](https://docs.microsoft.com/pt-br/powershell/azure/servicemanagement/install-azure-ps?view=azuresmps-4.0.0) <br>
