@@ -17,3 +17,8 @@ install-module Azure
 **Connect to an azure account** <br>
 Connect-AzureRmAccount <br>
 
+      Obs: 
+      Before install the module AzureRm
+      install-module AzureRM
+      
+
