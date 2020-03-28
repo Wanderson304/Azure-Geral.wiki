@@ -24,7 +24,7 @@ Connect-AzureRmAccount <br>
       Before install the module AzureRm
       install-module AzureRM
 
-      Caso seja necessário importe o modulo AzureRM
+      If necessary, import the AzureRM module
       Import-Module AzureRM 
       
 
