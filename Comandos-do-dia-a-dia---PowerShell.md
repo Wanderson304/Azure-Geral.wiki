@@ -1,5 +1,8 @@
 **Comandos do dia a dia**
 
+**Enable Script Execution in PowerShell** <br>
+Set-ExecutionPolicy RemoteSigned
+
 ****Exibir opções de comandos**** <br>
 
 gcm -Module Azure* -Verb [Nome do comando] <br>
@@ -20,5 +23,8 @@ Connect-AzureRmAccount <br>
       Obs: 
       Before install the module AzureRm
       install-module AzureRM
+
+      Caso seja necessário importe o modulo AzureRM
+      Import-Module AzureRM 
       
 
