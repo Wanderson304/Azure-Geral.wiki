@@ -30,6 +30,6 @@ Connect-AzureRmAccount <br>
 **Verificar se PowerShell_RM est[a instalado** <br>
 Get-Module PowerShellGet -list | Select-Object Name,Version,Path
 
-**Exibir as assinaturas da conta**
-Get-AzSubscription <br>
+**Exibir as assinaturas da conta** <br>
+Get-AzSubscription 
 
