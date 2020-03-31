@@ -26,5 +26,7 @@ Connect-AzureRmAccount <br>
 
       If necessary, import the AzureRM module
       Import-Module AzureRM 
-      
+    
+**Verificar se PowerShell_RM est[a instalado** <br>
+Get-Module PowerShellGet -list | Select-Object Name,Version,Path
 
