@@ -33,3 +33,5 @@ Get-Module PowerShellGet -list | Select-Object Name,Version,Path
 **Exibir as assinaturas da conta** <br>
 Get-AzSubscription 
 
+**Exibir todos os grupos de recursos** <br>
+Get-AzResourceGroup 
