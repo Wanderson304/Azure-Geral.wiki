@@ -3,7 +3,7 @@
 **Sistemas**
 
 1 - [Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) <br>
-2 - [Microsoft Azure Administrator Exame AZ-104:](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) <br>
+2 - [Microsoft Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) <br>
 3 - [Microsoft Certified: Azure Security Engineer Associate Exame AZ-500](https://docs.microsoft.com/pt-br/learn/certifications/azure-security-engineer) <br>
 
 
