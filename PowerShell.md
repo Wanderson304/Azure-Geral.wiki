@@ -12,3 +12,11 @@
 
 [Início rápido do PowerShell no Azure Cloud Shell](https://docs.microsoft.com/pt-br/azure/cloud-shell/quickstart-powershell) <br>
 [Apresentação do novo módulo Az do Azure PowerShell](https://docs.microsoft.com/pt-br/powershell/azure/new-azureps-module-az?view=azps-3.6.1) <br>
+
+**Outros**
+
+[Criando máquinas virtuais básicas via Powershell](https://www.mundotibrasil.com.br/criando-maquinas-virtuais-basicas-via-powershell/) <br>
+[Como automatizar a criação de máquinas virtuais para laboratório utilizando um script de Windows Powershell](https://cooperati.com.br/2018/08/script-vm-powershell/) <br>
+[]() <br>
+
+
