@@ -1,6 +1,7 @@
 
 **Azure VM**
 
+[Máquinas virtuais do Windows no Azure](https://docs.microsoft.com/pt-br/azure/virtual-machines/windows/) <br>
 
 [Automatizar inicialização e desligamento de VMs do Azure](https://cloudsquad.com.br/azure/automatizar-inicializacao-e-desligamento-de-vms-do-azure/) <br>
 [Configurar o desligamento automático de VMs para um laboratório](https://docs.microsoft.com/pt-br/azure/lab-services/how-to-enable-shutdown-disconnect) <br>
