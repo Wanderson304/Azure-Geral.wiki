@@ -1,0 +1,13 @@
+**Azure Backup**
+
+[Documentação de serviço de Backup do Azure](https://docs.microsoft.com/pt-br/azure/backup/) <br>
+
+**Outros**
+
+1 - [Microsoft Azure Backup: Proteja seu ambiente](https://www.udemy.com/course/microsoft-azure-backup-proteja-seu-ambiente/) <br>
+2 - [Perguntas frequentes-fazer backup de VMs do Azure](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-vm-backup-faq) <br>
+3 - [Fazer backup de máquinas virtuais do Azure em um cofre dos Serviços de Recuperação](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-arm-vms-prepare) <br>
+4 - [Uma visão geral do backup de VM do Azure](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-vms-introduction) <br>
+5 - [O suporte do Backup do Azure para discos grandes de até 30 TB está em versão prévia pública](https://azure.microsoft.com/pt-br/updates/azurebackuplargediskpreview/) <br>
+6 - [Tutorial: Fazer backup e restaurar arquivos para máquinas virtuais do Windows no Azure](https://docs.microsoft.com/pt-br/azure/virtual-machines/windows/tutorial-backup-vms) <br>
+7 - [Como restaurar dados de VM do Azure no portal do Azure](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-arm-restore-vms) <br>
