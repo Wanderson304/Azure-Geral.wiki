@@ -5,9 +5,10 @@
 1 - [Azure Migration Center](https://azure.microsoft.com/pt-br/migration/) <br>
 2 - [Como migrar](https://azure.microsoft.com/pt-br/migration/migration-journey/) <br>
 3 - [Programa de Migração do Azure](https://azure.microsoft.com/pt-br/migration/migration-program/) - **Orientações e ajuda da Microsoft**<br>
+4 - [Pré-requisitos de migração C2C da AWS para o Azure](https://www.microfocus.com/documentation/platespin/platespin-migrate-2018-11/pt-br/migrate-user/reqts-c2c-aws2azure.html) <br>
 
-4 - [Recursos de migração na nuvem](https://azure.microsoft.com/pt-br/migration/resources/) <br>
-5 - [Serviço de migração de banco de dados do Azure](https://azure.microsoft.com/pt-br/services/database-migration/) <br>
+1 - [Recursos de migração na nuvem](https://azure.microsoft.com/pt-br/migration/resources/) <br>
+2 - [Serviço de migração de banco de dados do Azure](https://azure.microsoft.com/pt-br/services/database-migration/) <br>
 
 
 
