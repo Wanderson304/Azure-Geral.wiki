@@ -10,3 +10,7 @@
 [AzureCLI – Automatizando ligamento e desligamento de VM via Azure](https://fabiosilva.com.br/2017/11/06/azurecli-automatizando-ligamento-e-desligamento-de-vm-via-azure/) <br>
 [Redução de custos com VMs (Parte 1)](https://blog.azureacademy.com.br/2020/03/23/reducao-de-custos-com-vms-parte-1/) <br>
 [Redução de custos com VMs (Parte 2)](https://blog.azureacademy.com.br/2020/03/24/reducao-de-custos-com-vms-parte-2/) <br>
+
+[Série de Máquina Virtual](https://azure.microsoft.com/pt-br/pricing/details/virtual-machines/series/) <br>
+[Preços das máquinas virtuais do Windows](https://azure.microsoft.com/pt-br/pricing/details/virtual-machines/windows/) <br>
+[Tamanhos das Máquinas Virtuais de uso geral](https://docs.microsoft.com/pt-br/azure/virtual-machines/sizes-general) <br>
