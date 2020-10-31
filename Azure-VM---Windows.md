@@ -1,5 +1,5 @@
 
-**Azure VM**
+**Azure VM - Windows**
 
 [Máquinas virtuais do Windows no Azure](https://docs.microsoft.com/pt-br/azure/virtual-machines/windows/) <br>
 
