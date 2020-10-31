@@ -10,6 +10,10 @@
 1 - [Recursos de migração na nuvem](https://azure.microsoft.com/pt-br/migration/resources/) <br>
 2 - [Serviço de migração de banco de dados do Azure](https://azure.microsoft.com/pt-br/services/database-migration/) <br>
 
+**Projetos**
+
+[Migração AWS - Azure](https://github.com/MicrosoftDocs/azure-docs.pt-br/blob/master/articles/site-recovery/migrate-tutorial-aws-azure.md) <br>
+
 
 
 
