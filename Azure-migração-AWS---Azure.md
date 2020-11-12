@@ -15,5 +15,7 @@
 [Migração AWS - Azure](https://github.com/MicrosoftDocs/azure-docs.pt-br/blob/master/articles/site-recovery/migrate-tutorial-aws-azure.md) <br>
 
 
+**Series**
 
+[Migrando sua infraestrutura AWS para o Azure](Migrando sua infraestrutura AWS para o Azure) <br>
 
