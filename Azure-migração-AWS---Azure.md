@@ -17,5 +17,5 @@
 
 **Series**
 
-[Migrando sua infraestrutura AWS para o Azure](Migrando sua infraestrutura AWS para o Azure) <br>
+[Migrando sua infraestrutura AWS para o Azure](https://www.youtube.com/watch?v=Es4MTwxw93I) <br>
 
