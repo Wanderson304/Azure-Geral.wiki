@@ -11,3 +11,7 @@
 5 - [O suporte do Backup do Azure para discos grandes de até 30 TB está em versão prévia pública](https://azure.microsoft.com/pt-br/updates/azurebackuplargediskpreview/) <br>
 6 - [Tutorial: Fazer backup e restaurar arquivos para máquinas virtuais do Windows no Azure](https://docs.microsoft.com/pt-br/azure/virtual-machines/windows/tutorial-backup-vms) <br>
 7 - [Como restaurar dados de VM do Azure no portal do Azure](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-arm-restore-vms) <br>
+
+**Séries**
+
+1 - [Backup de VMs no Azure com o Azure Backup](https://www.youtube.com/watch?v=kLdiHsMcWDQ) <br>
