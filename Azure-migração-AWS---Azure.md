@@ -20,4 +20,5 @@
 [Migrando sua infraestrutura AWS para o Azure](https://www.youtube.com/watch?v=Es4MTwxw93I) <br>
 [Migrando Ambientes para o Azure](https://www.youtube.com/watch?v=Ef6pv3gcW4A) <br>
 [Migração, Segurança e Continuidade em Cloud](https://www.youtube.com/watch?v=TRHLbbMyzQ4) <br>
+[Migração de Datacenter para o Microsoft Azure | Talk Expert](https://www.youtube.com/watch?v=f5pVxd1C2Ow) <br>
 
