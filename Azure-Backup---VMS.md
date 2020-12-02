@@ -15,3 +15,4 @@
 **Séries**
 
 1 - [Backup de VMs no Azure com o Azure Backup](https://www.youtube.com/watch?v=kLdiHsMcWDQ) <br>
+2 - [Backup de Serviços no Azure](https://www.youtube.com/watch?v=3ybFxkxJ-2s) <br>
