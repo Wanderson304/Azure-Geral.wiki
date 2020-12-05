@@ -1,2 +1,0 @@
-**MFA - Multi Factor Authentication**
-
