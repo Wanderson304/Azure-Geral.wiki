@@ -1,0 +1,4 @@
+**Projetos**
+
+[Introducción al curso (Wordpress en Azure)(PaaS)](https://www.youtube.com/watch?v=zIGObRDk05Y&list=PLWDmZWXFtqIpFN77dN_uela9t-YOk500S) <br>
+[Hospedando projetos Web no Azure: de um site estático a um cluster Kubernetes](https://www.youtube.com/watch?v=11HUcQmwOFE) <br>
