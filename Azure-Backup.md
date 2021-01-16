@@ -2,7 +2,12 @@
 
 [Documentação de serviço de Backup do Azure](https://docs.microsoft.com/pt-br/azure/backup/) <br>
 
-**Outros**
+**Séries**
+
+1 - [Backup de VMs no Azure com o Azure Backup](https://www.youtube.com/watch?v=kLdiHsMcWDQ) <br>
+2 - [Backup de Serviços no Azure](https://www.youtube.com/watch?v=3ybFxkxJ-2s) <br>
+
+**Backup - VMS**
 
 1 - [Microsoft Azure Backup: Proteja seu ambiente](https://www.udemy.com/course/microsoft-azure-backup-proteja-seu-ambiente/) <br>
 2 - [Perguntas frequentes-fazer backup de VMs do Azure](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-vm-backup-faq) <br>
@@ -12,7 +17,6 @@
 6 - [Tutorial: Fazer backup e restaurar arquivos para máquinas virtuais do Windows no Azure](https://docs.microsoft.com/pt-br/azure/virtual-machines/windows/tutorial-backup-vms) <br>
 7 - [Como restaurar dados de VM do Azure no portal do Azure](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-arm-restore-vms) <br>
 
-**Séries**
+**Backup - Database**
 
-1 - [Backup de VMs no Azure com o Azure Backup](https://www.youtube.com/watch?v=kLdiHsMcWDQ) <br>
-2 - [Backup de Serviços no Azure](https://www.youtube.com/watch?v=3ybFxkxJ-2s) <br>
+
