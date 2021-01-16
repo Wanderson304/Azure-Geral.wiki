@@ -2,14 +2,19 @@
 
 [Documentação de serviço de Backup do Azure](https://docs.microsoft.com/pt-br/azure/backup/) <br>
 
-**Séries**
+**Formação**
 
 1 - [Backup de VMs no Azure com o Azure Backup](https://www.youtube.com/watch?v=kLdiHsMcWDQ) <br>
 2 - [Backup de Serviços no Azure](https://www.youtube.com/watch?v=3ybFxkxJ-2s) <br>
+3 - [Azure Backup - #1 - Scalable & Flexible](https://www.youtube.com/watch?v=F1YCbEYV4_Y&list=PL-V4YVm6AmwVqPqJk9aBQqgJU-lMlC3dL) <br>
+4 - [Azure Backup - Realizando backup de VMs e arquivos](https://www.youtube.com/watch?v=VwYyC1tzuww) <br>
+5 - [How to Use Azure Site Recovery for Backup, Migration, and Disaster Recovery](https://www.youtube.com/watch?v=NpAc1XFdkJM) <br>
+
+
+
+
 
 **Outros**
-
-
 
 **Backup - VMS**
 
