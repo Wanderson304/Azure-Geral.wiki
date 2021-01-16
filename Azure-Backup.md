@@ -25,6 +25,12 @@
 6 - [Tutorial: Fazer backup e restaurar arquivos para máquinas virtuais do Windows no Azure](https://docs.microsoft.com/pt-br/azure/virtual-machines/windows/tutorial-backup-vms) <br>
 7 - [Como restaurar dados de VM do Azure no portal do Azure](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-arm-restore-vms) <br>
 
-**Backup - Database**
+**Backup - Databases**
+
+Relacionando a [SQL Server Azure](https://github.com/Wanderson304/Azure-Databases/wiki/SQL-Server-Azure) <br> 
+
+[Azure Backup for SQL Server on Azure now in public preview](https://azure.microsoft.com/pt-br/blog/azure-backup-for-sql-server-on-azure-vm-public-preview/) <br>
+[Recuperar usando backups automatizados de banco de dados-banco de dados SQL do Azure & SQL Instância Gerenciada](https://docs.microsoft.com/pt-br/azure/azure-sql/database/recovery-using-backups) <br>
+
 
 
