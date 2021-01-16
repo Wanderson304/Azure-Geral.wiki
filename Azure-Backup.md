@@ -7,7 +7,15 @@
 1 - [Backup de VMs no Azure com o Azure Backup](https://www.youtube.com/watch?v=kLdiHsMcWDQ) <br>
 2 - [Backup de Serviços no Azure](https://www.youtube.com/watch?v=3ybFxkxJ-2s) <br>
 
+**Outros**
+
+
+
 **Backup - VMS**
+
+0 - [Gerenciar backups de VM do Azure com o serviço de backup do Azure](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-manage-vms) <br>
+0 - [Fazer backup de máquinas virtuais do Azure em um cofre dos Serviços de Recuperação](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-arm-vms-prepare) <br>
+0 - [Monitorar e gerenciar cofres dos Serviços de Recuperação](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-manage-windows-server) <br>
 
 1 - [Microsoft Azure Backup: Proteja seu ambiente](https://www.udemy.com/course/microsoft-azure-backup-proteja-seu-ambiente/) <br>
 2 - [Perguntas frequentes-fazer backup de VMs do Azure](https://docs.microsoft.com/pt-br/azure/backup/backup-azure-vm-backup-faq) <br>
