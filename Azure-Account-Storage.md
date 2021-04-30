@@ -8,6 +8,7 @@
 [Gerenciamento do Ciclo de vida do Armazenamento BLOBs do Azure](https://www.youtube.com/watch?v=HLQupeR7rb4&t=892s) <br>
 [Microsoft Azure Storage](https://www.udemy.com/course/microsoft-azure-storage/) <br>
 [Implementando e Gerenciando Storage no Azure](https://www.udemy.com/course/az-100t02-implementando-e-gerenciando-storage-no-azure/) <br>
+[Configurando AZURE File Sync e Recuperando a Replicação em caso de FALHA](https://www.youtube.com/watch?v=RIuc1BOnS9s) <br>
 
 **Outros**
 
