@@ -7,7 +7,8 @@
 [Academiams](https://www.academiams.com.br/start) <br>
 [Cursos Zecanunes](https://cursos.zecanunes.com.br/courses/?type=my-courses)
 [Guilherme Maia](https://www.youtube.com/c/GuilhermeMaia/search?query=Como%20executar%20SQL%20Server%20no%20Azure) <br>
-[http://www.comunidadecloudexpert.com.br/](https://www.youtube.com/watch?v=MeeTg5wsroc) <br>
+[Comunidadecloudexpert](https://www.youtube.com/channel/UCVBWy8YTE9rIKr8XCwRbmvQ) <br>
+[Azureezy](https://azureezy.com/) <br>
 
 
 
