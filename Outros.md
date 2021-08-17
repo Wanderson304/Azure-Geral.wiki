@@ -1,4 +1,3 @@
 **Outros**
 
-[Remover o comando de desligamento do Windows do menu iniciar](https://docs.microsoft.com/pt-br/azure/lab-services/how-to-windows-shutdown) <br>
-[Como impedir visitantes de desligar o seu PC com Windows 10](https://www.techtudo.com.br/dicas-e-tutoriais/noticia/2016/05/como-impedir-visitantes-de-desligar-o-seu-pc-com-windows-10.html) <br>
+[Azurespeed](https://www.azurespeed.com/Azure/Latency) - Medir latência de regiões <br>
