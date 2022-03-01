@@ -19,11 +19,11 @@
 
 [Exame AZ-801](https://docs.microsoft.com/en-us/learn/certifications/exams/az-801) <br>
 
-[Secure Windows Server on-premises and hybrid infrastructures](https://docs.microsoft.com/en-us/learn/paths/secure-windows-server-premises-hybrid-infrastructures/) <br>
-[Implement Windows Server high availability](https://docs.microsoft.com/en-us/learn/paths/implement-windows-server-high-availability/) <br>
-[Implement disaster recovery in Windows Server on-premises and hybrid environments](https://docs.microsoft.com/en-us/learn/paths/implement-disaster-recovery-windows-server-premises/) <br>
-[Migrate servers and workloads in on-premises and hybrid environments](https://docs.microsoft.com/en-us/learn/paths/migrate-servers-workloads-premises-hybrid-environments/) <br>
-[Monitor and troubleshoot Windows Server environments](https://docs.microsoft.com/en-us/learn/paths/monitor-troubleshoot-windows-server-environments/) <br>
+1 - [Secure Windows Server on-premises and hybrid infrastructures](https://docs.microsoft.com/en-us/learn/paths/secure-windows-server-premises-hybrid-infrastructures/) <br>
+2 - [Implement Windows Server high availability](https://docs.microsoft.com/en-us/learn/paths/implement-windows-server-high-availability/) <br>
+3 - [Implement disaster recovery in Windows Server on-premises and hybrid environments](https://docs.microsoft.com/en-us/learn/paths/implement-disaster-recovery-windows-server-premises/) <br>
+4 - [Migrate servers and workloads in on-premises and hybrid environments](https://docs.microsoft.com/en-us/learn/paths/migrate-servers-workloads-premises-hybrid-environments/) <br>
+5 - [Monitor and troubleshoot Windows Server environments](https://docs.microsoft.com/en-us/learn/paths/monitor-troubleshoot-windows-server-environments/) <br>
 
 [AZ-801 : Configuring Windows Server Hybrid Adv Services Test](https://www.udemy.com/course/configuring-windows-server-hybrid-adv-services-test/) <br>
 
