@@ -9,6 +9,7 @@
 [Guilherme Maia](https://www.youtube.com/c/GuilhermeMaia/search?query=Como%20executar%20SQL%20Server%20no%20Azure) <br>
 [Comunidadecloudexpert](https://www.youtube.com/channel/UCVBWy8YTE9rIKr8XCwRbmvQ) <br>
 [Azureezy](https://azureezy.com/) <br>
+[Ali Tajran](https://www.alitajran.com/change-users-upn-with-powershell/#:~:text=On%20the%20Active%20Directory%20Domains,The%20UPN%20is%20added%20successfully) - **TOP** <br>
 
 
 
