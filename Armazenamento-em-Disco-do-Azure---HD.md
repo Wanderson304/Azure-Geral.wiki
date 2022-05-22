@@ -6,3 +6,7 @@
 
 [Gerenciamento do Ciclo de vida do Armazenamento BLOBs do Azure](https://www.youtube.com/watch?v=HLQupeR7rb4) <br>
 [Migração de File Server para Cloud com o Azure File Sync](https://www.youtube.com/watch?v=_0_PywegFdQ) <br>
+
+**Outros**
+
+[**Desafio Azure 2.0 - Primeira estrela na Prática**](https://www.youtube.com/watch?v=Li3jo1JnAr4&list=PLRDE_Sn9kWTNCAu08JbDHy01wYJE-yoge) - Ensina a anexar disco do Storage Account<br>
