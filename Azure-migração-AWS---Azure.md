@@ -23,3 +23,7 @@
 [Migração de Datacenter para o Microsoft Azure | Talk Expert](https://www.youtube.com/watch?v=f5pVxd1C2Ow) <br>
 [Azure 360 - Migrando ambientes de Infra, Dev e Data para Cloud](https://www.youtube.com/watch?v=PKRxTIjgwKs) <br>
 
+**Outros**
+
+[Mover uma VM Windows do Amazon AWS (Web Services) para uma máquina virtual do Azure](https://docs.microsoft.com/pt-br/azure/virtual-machines/windows/aws-to-azure) <br>
+
