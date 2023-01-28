@@ -3,6 +3,7 @@
 
 [Comunidade Azure Oficial](https://docs.microsoft.com/en-us/answers/products/azure?product=compute) <br>
 [Azure na Prática](https://www.youtube.com/c/AzurenaPr%C3%A1tica/playlists) <br>
+[Dicas rápidas sobre azure site oficial Microsoft](https://microsoft.github.io/AzureTipsAndTricks/blog/blog/tip288.html) <br>
 [Cloud Solution Architects](https://www.youtube.com/c/CloudSolutionArchitects) - [[Arquitetos Microsoft]]<br>
 [TFTEC](https://www.tftec.com.br/courses.html) <br>
 [Azure Academy](azureacademy.com.br) <br>
