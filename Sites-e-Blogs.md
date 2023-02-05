@@ -7,6 +7,7 @@
 [Cloud Solution Architects](https://www.youtube.com/c/CloudSolutionArchitects) - [[Arquitetos Microsoft]]<br>
 [TFTEC](https://www.tftec.com.br/courses.html) <br>
 [Azure Academy](azureacademy.com.br) <br>
+[Josue Vidal](https://www.youtube.com/@JosueVidal) <br>
 [Academiams](https://www.academiams.com.br/start) <br>
 [Cursos Zecanunes](https://cursos.zecanunes.com.br/courses/?type=my-courses)
 [Guilherme Maia](https://www.youtube.com/c/GuilhermeMaia/search?query=Como%20executar%20SQL%20Server%20no%20Azure) <br>
