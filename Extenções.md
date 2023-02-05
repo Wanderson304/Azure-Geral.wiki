@@ -6,6 +6,8 @@
 [A Lap around the new Azure VM Extension | Azure Tips and Tricks](https://www.youtube.com/watch?v=9Azx4mczxUk) <br>
 [How to Enable and configure Azure diagnostics extension for Azure VM (Linux And Windows)](https://www.youtube.com/watch?v=7jKYfFd2tQs) <br>
 
+Associado a [Azure Automação](https://github.com/Wanderson304/Azure-Geral/wiki/7.0-Azure-Automa%C3%A7%C3%A3o) <br>
+
 **Outros**
 
 [????]() <br>
