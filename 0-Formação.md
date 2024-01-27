@@ -4,6 +4,8 @@
 [Azure Status](https://status.azure.com/en-us/status) <br>
 [Imaginecup](https://imaginecup.microsoft.com/) <br>
 [Samples](https://learn.microsoft.com/en-us/samples/browse/) - Templates e exemplos de implantação<br>
+[Site de planos de carreira - Oficial Microsoft](https://learn.microsoft.com/pt-br/training/career-paths/solution-architect) - [[TOP]] <br>
+[Plano de carreira do Administrador - Azure](https://learn.microsoft.com/pt-br/collections/w1n3tymqjggp88) - [[TOP]]
 
 **Básica**
 
