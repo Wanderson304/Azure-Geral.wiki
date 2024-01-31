@@ -31,5 +31,6 @@
 1 - [Microsoft AZ-303 / 300: Azure Architect Technologies](https://www.udemy.com/course/microsoft-az-300-azure-architect-technologies/) <br>
 2 - [Microsoft AZ-304 / 305: Azure Architect Design - UPDATED -2020](https://www.udemy.com/course/exam-az-microsoft-azure-exam-role1/) <br>
 3 - [Curso formação AZ-303 na TFTEC](https://www.tftec.com.br/programa_303.html) <br>
+4 - [CURSO OFICIAL AZ-305](https://learn.microsoft.com/pt-br/training/courses/az-305t00?wt.mc_id=studentamb_335523) - [[FAÇA ESSE CURSO ANTES DO EXAME]]
 
 Siga para o preparatório para [Certificação AZ-305](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
