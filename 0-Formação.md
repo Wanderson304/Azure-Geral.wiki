@@ -24,6 +24,7 @@
 5.1 - [Como Implementar o Azure do ZERO | Guilherme Maia](https://www.youtube.com/watch?v=vsRIZ6Ez6-4) - **OK**<br>
 5.2 - [AZ-104 Administrator](https://www.youtube.com/watch?v=413zBdy_ocQ&list=PLBUNlq0o5irQ8xx7OpnF6dUH5Zfx_imUI) - **OK** <br>
 5.3 - [AZ-104 Microsoft Azure Administrator Certification 2022](https://www.udemy.com/course/microsoft-certified-azure-administrator/) - **Preparatório Az-104** - ... <br>
+5.3 - [Curso Ofcial Microaoft](https://learn.microsoft.com/pt-br/training/courses/az-104t00?wt.mc_id=studentamb_335523) - [[FAÇA ANTES DE TENTAR O EXAME]]<br>
  
 **Avançado** <br>
 
