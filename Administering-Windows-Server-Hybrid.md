@@ -22,9 +22,9 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 
 **Microsoft Certified: Windows Server Hybrid Administrator Associate**
 
-**Administering Windows Server Hybrid Core Infrastructure**
+**Exame Administering Windows Server Hybrid Core Infrastructure**
 
-[Guia de estudos(https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-800) <br>
+[Guia de estudos](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-800) <br>
 [Exame AZ-800](https://docs.microsoft.com/en-us/learn/certifications/exams/az-800) <br>
 
 1 - [Manage Windows Servers and workloads in a hybrid environment](https://docs.microsoft.com/en-us/learn/paths/manage-windows-servers-workloads-hybrid-environment/) <br>
@@ -36,7 +36,10 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 
 [AZ-800 Course Administering Windows Server Hybrid Core Inf.](https://www.udemy.com/course/az-800-course-administering-windows-server-hybrid-core-inf/) <br> 
 
-**Configuring Windows Server Hybrid Advanced Services**
+[FAÇA 3 SIMULADOS] <br>
+[SIGA PARA CERTIFICAÇÃO]
+
+**Exame Configuring Windows Server Hybrid Advanced Services**
 
 [Guia de estudos](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-801) <br>
 [Exame AZ-801](https://docs.microsoft.com/en-us/learn/certifications/exams/az-801) <br>
@@ -48,6 +51,9 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 5 - [Monitor and troubleshoot Windows Server environments](https://docs.microsoft.com/en-us/learn/paths/monitor-troubleshoot-windows-server-environments/) <br>
 
 [AZ-801 : Configuring Windows Server Hybrid Adv Services Test](https://www.udemy.com/course/configuring-windows-server-hybrid-adv-services-test/) <br>
+
+[FAÇA 3 SIMULADOS] <br>
+[SIGA PARA CERTIFICAÇÃO]
 
 **Outros**
 
