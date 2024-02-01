@@ -11,12 +11,10 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 [AZ 800 Administering Windows Server Hybrid Core Infrastructure part 4](https://www.youtube.com/watch?v=wfq9wZk-Evs) <br>
 [AZ 800 Administering Windows Server Hybrid Core Infrastructure - Part5](https://www.youtube.com/watch?v=KU_d4BLUeOE) <br>
 
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[AZ 801: Configuring Windows Server Hybrid Advanced Services (Free training)](https://www.youtube.com/watch?v=eufC11Fit4o) <br>
+[AZ 801 Configuring Windows Server Hybrid Advanced Services Day 2](https://www.youtube.com/watch?v=9M9iZubwM_4) <br>
+[AZ 801 Configuring Windows Server Hybrid Advanced Services Day 3](https://www.youtube.com/watch?v=O9wNetTvTf8) <br>
+[AZ 801 Configuring Windows Server Hybrid Advanced Services Day 4](https://www.youtube.com/watch?v=CIac_0tw1LI) <br>
 
 ===================================================================================================
 
