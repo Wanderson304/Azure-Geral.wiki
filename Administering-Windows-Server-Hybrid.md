@@ -9,6 +9,8 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 [Adicionando um segundo AD e gerenciando as FSMOs - Série AZ-800/02](https://www.youtube.com/watch?v=rsMm762GLcI) <br>
 [Relação de confiança no Active Directory - Série AZ-800/03](https://www.youtube.com/watch?v=IH5xIE6djNI) <br>
 
+[Curso de Certificação Windows Server Hybrid Administrator Associate Preparatório para os exames AZ-800 e AZ-801](https://tioinaldo.com/cursos/az800-az801/) <br>
+
 [AZ 800 Administering Windows Server Hybrid Core Infrastructure Full Course](https://www.youtube.com/watch?v=RHZh5PsixNo) <br>
 [AZ 800 Administering Windows Server Hybrid Core Infrastructure - Part 1](https://www.youtube.com/watch?v=hS5ai6SGY6c) <br>
 [AZ 800 Administering Windows Server Hybrid Core Infrastructure - Part2](https://www.youtube.com/watch?v=Et2yKg1dmKM) <br>
