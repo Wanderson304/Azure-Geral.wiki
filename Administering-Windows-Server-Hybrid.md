@@ -2,6 +2,7 @@
 
 [Doc ]()
 
+Associado a [Windows Server](https://github.com/Wanderson304/Windows-Server/wiki/0.0-Treinamentos) <br>
 Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
 [Instalando o Active Directory - Série AZ-800/01](https://www.youtube.com/watch?v=12nc61_2V7s) <br>
