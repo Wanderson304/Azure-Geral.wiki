@@ -57,7 +57,7 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 
 [AZ-801 : Configuring Windows Server Hybrid Adv Services Test](https://www.udemy.com/course/configuring-windows-server-hybrid-adv-services-test/) <br>
 
-[SIMULADOS](https://www.udemy.com/course/passe-no-az-801-configuring-windows-server-hybrid-advanced/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.PT_cc.BR&utm_term=_._ag_114148736799_._ad_658067503872_._de_c_._dm__._pl__._ti_dsa-390605881331_._li_1031811_._pd__._&gad_source=1&gclid=CjwKCAiA_OetBhAtEiwAPTeQZ6J66dUvs5dSzj5jXUmobCEg9GgYDB2JGUT03ovXX3QqkXdc_uXULBoCY08QAvD_BwE <br>
+[SIMULADOS](https://www.udemy.com/course/passe-no-az-801-configuring-windows-server-hybrid-advanced/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.PT_cc.BR&utm_term=_._ag_114148736799_._ad_658067503872_._de_c_._dm__._pl__._ti_dsa-390605881331_._li_1031811_._pd__._&gad_source=1&gclid=CjwKCAiA_OetBhAtEiwAPTeQZ6J66dUvs5dSzj5jXUmobCEg9GgYDB2JGUT03ovXX3QqkXdc_uXULBoCY08QAvD_BwE) <br>
 [[SIGA PARA CERTIFICAÇÃO]]
 
 **Outros**
