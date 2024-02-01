@@ -1,9 +1,32 @@
 **Administering Windows Server Hybrid**
 
-[Doc ](???) <br>
+[Doc ]()
+
+Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+
+[AZ 800 Administering Windows Server Hybrid Core Infrastructure Full Course](https://www.youtube.com/watch?v=RHZh5PsixNo) <br>
+[AZ 800 Administering Windows Server Hybrid Core Infrastructure - Part 1](https://www.youtube.com/watch?v=hS5ai6SGY6c) <br>
+[AZ 800 Administering Windows Server Hybrid Core Infrastructure - Part2](https://www.youtube.com/watch?v=Et2yKg1dmKM) <br>
+[AZ 800 Administering Windows Server Hybrid Core Infrastructure (Part 3)](https://www.youtube.com/watch?v=O7F3EhB0uVw) <br>
+[AZ 800 Administering Windows Server Hybrid Core Infrastructure part 4](https://www.youtube.com/watch?v=wfq9wZk-Evs) <br>
+[AZ 800 Administering Windows Server Hybrid Core Infrastructure - Part5](https://www.youtube.com/watch?v=KU_d4BLUeOE) <br>
+
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
+===================================================================================================
+
+**Certificação**
+
+**Microsoft Certified: Windows Server Hybrid Administrator Associate**
 
 **Administering Windows Server Hybrid Core Infrastructure**
 
+[Guia de estudos(https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-800) <br>
 [Exame AZ-800](https://docs.microsoft.com/en-us/learn/certifications/exams/az-800) <br>
 
 1 - [Manage Windows Servers and workloads in a hybrid environment](https://docs.microsoft.com/en-us/learn/paths/manage-windows-servers-workloads-hybrid-environment/) <br>
@@ -17,6 +40,7 @@
 
 **Configuring Windows Server Hybrid Advanced Services**
 
+[Guia de estudos](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-801) <br>
 [Exame AZ-801](https://docs.microsoft.com/en-us/learn/certifications/exams/az-801) <br>
 
 1 - [Secure Windows Server on-premises and hybrid infrastructures](https://docs.microsoft.com/en-us/learn/paths/secure-windows-server-premises-hybrid-infrastructures/) <br>
