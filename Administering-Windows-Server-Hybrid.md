@@ -41,7 +41,7 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 
 [AZ-800 Course Administering Windows Server Hybrid Core Inf.](https://www.udemy.com/course/az-800-course-administering-windows-server-hybrid-core-inf/) <br> 
 
-[[FAÇA 3 SIMULADOS]] <br>
+[SIMULADOS](https://www.udemy.com/course/passe-no-az-800-simulados-az800-windows-server-hybrid-adm/) <br>
 [[SIGA PARA CERTIFICAÇÃO]]
 
 **Exame Configuring Windows Server Hybrid Advanced Services**
