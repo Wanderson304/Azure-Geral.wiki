@@ -2,6 +2,7 @@
 **Sites e Blogs**
 
 [Comunidade Azure Oficial](https://docs.microsoft.com/en-us/answers/products/azure?product=compute) <br>
+[Knowledge](https://knowledge-junction.in/) - [[TOP]] <br>
 [Azure na Prática](https://www.youtube.com/c/AzurenaPr%C3%A1tica/playlists) <br>
 [Dicas e Truques Azure - oficial Microsoft](https://microsoft.github.io/AzureTipsAndTricks/blog/blog/tip288.html) - [[ Maratonar ]] <br>
 [Cloud Solution Architects](https://www.youtube.com/c/CloudSolutionArchitects) - [[Arquitetos Microsoft]]<br>
