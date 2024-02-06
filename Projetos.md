@@ -8,6 +8,4 @@
 5 - [Subindo Aplicação Do Zero no Azure](https://www.youtube.com/watch?v=HDD5yofvwCI) <br>
 6 - [Como criar seu Primeiro ambiente no Azure | Cloud Computing](https://www.youtube.com/watch?v=eMaPd_9LPQ8) <br>
 7 - [Modelos de Arquitetura para Projetos de Data Mesh no Microsoft Azure](https://www.youtube.com/watch?v=dI7JsBQgoSU) <br>
-8 - []() <br>
-9 - []() <br>
-10 - []() <br>
+
