@@ -39,3 +39,7 @@
 4 - [CURSO OFICIAL AZ-305](https://learn.microsoft.com/pt-br/training/courses/az-305t00?wt.mc_id=studentamb_335523) - [[FAÇA ESSE CURSO ANTES DO EXAME]]
 
 Siga para o preparatório para [Certificação AZ-305](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+
+**Outros**
+
+[AZ 104 Azure Administrator training course](https://www.youtube.com/watch?v=S69w6fqETeY) <br>
