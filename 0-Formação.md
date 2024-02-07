@@ -38,10 +38,12 @@
 3 - [Curso formação AZ-303 na TFTEC](https://www.tftec.com.br/programa_303.html) <br>
 4 - [CURSO OFICIAL AZ-305](https://learn.microsoft.com/pt-br/training/courses/az-305t00?wt.mc_id=studentamb_335523) - [[FAÇA ESSE CURSO ANTES DO EXAME]]
 
+[AZ-104 Microsoft Azure Administrator Certification 2022](https://www.udemy.com/course/microsoft-certified-azure-administrator/) - **Preparatório Az-104 PT-BR**<br>
+[Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
+
 Siga para o preparatório para [Certificação AZ-305](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+
 
 **Outros**
 
-[AZ-104 Microsoft Azure Administrator Certification 2022](https://www.udemy.com/course/microsoft-certified-azure-administrator/) - **Preparatório Az-104 PT-BR**<br>
-[Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
-[AZ 104 Azure Administrator training course](https://www.youtube.com/watch?v=S69w6fqETeY) <br>
+[????]() <br>
