@@ -42,5 +42,6 @@ Siga para o preparatório para [Certificação AZ-305](https://github.com/Wander
 
 **Outros**
 
+[Microsoft Azure Infraestrutura - Curso Completo](https://www.youtube.com/watch?v=Xc-PRLIx-lQ&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=51) -[[Maratonar]]<br><br>
 [Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
 [AZ 104 Azure Administrator training course](https://www.youtube.com/watch?v=S69w6fqETeY) <br>
