@@ -23,6 +23,7 @@
 
 5.1 - [Como Implementar o Azure do ZERO | Guilherme Maia](https://www.youtube.com/watch?v=vsRIZ6Ez6-4) - **OK**<br>
 5.2 - [AZ-104 Administrator](https://www.youtube.com/watch?v=413zBdy_ocQ&list=PLBUNlq0o5irQ8xx7OpnF6dUH5Zfx_imUI) - **OK** <br>
+5.3 [Microsoft Azure Infraestrutura - Curso Completo](https://www.udemy.com/course/azureinfraestrutura/) - ... <br>
 
 5.4 - [Microsoft Azure AZ-104 Azure Administrator + AZ-900](https://www.udemy.com/course/microsoft-azure-az-103-azure-administrator-associate/)<br>
 5.4 - [AZ-104 Microsoft Azure Administrator Certification 2023](https://www.udemy.com/course/microsoft-certified-azure-administrator/)<br>
@@ -42,6 +43,5 @@ Siga para o preparatório para [Certificação AZ-305](https://github.com/Wander
 **Outros**
 
 [AZ-104 Microsoft Azure Administrator Certification 2022](https://www.udemy.com/course/microsoft-certified-azure-administrator/) - **Preparatório Az-104 PT-BR**<br>
-[Microsoft Azure Infraestrutura - Curso Completo](https://www.udemy.com/course/azureinfraestrutura/) -[[Maratonar]]<br>
 [Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
 [AZ 104 Azure Administrator training course](https://www.youtube.com/watch?v=S69w6fqETeY) <br>
