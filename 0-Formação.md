@@ -5,7 +5,6 @@
 [Imaginecup](https://imaginecup.microsoft.com/) <br>
 [Samples](https://learn.microsoft.com/en-us/samples/browse/) - Templates e exemplos de implantação<br>
 [Site de planos de carreira - Oficial Microsoft](https://learn.microsoft.com/pt-br/training/career-paths/solution-architect) - [[TOP]] <br>
-[Plano de carreira do Administrador - Azure](https://learn.microsoft.com/pt-br/collections/w1n3tymqjggp88) - [[TOP]]
 
 **Básica**
 
@@ -38,8 +37,9 @@
 3 - [Curso formação AZ-303 na TFTEC](https://www.tftec.com.br/programa_303.html) <br>
 4 - [CURSO OFICIAL AZ-305](https://learn.microsoft.com/pt-br/training/courses/az-305t00?wt.mc_id=studentamb_335523) - [[FAÇA ESSE CURSO ANTES DO EXAME]]
 
-[AZ-104 Microsoft Azure Administrator Certification 2022](https://www.udemy.com/course/microsoft-certified-azure-administrator/) - **Preparatório Az-104 PT-BR**<br>
-[Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
+5.1 - [AZ-104 Microsoft Azure Administrator Certification 2022](https://www.udemy.com/course/microsoft-certified-azure-administrator/) - **Preparatório Az-104 PT-BR**<br>
+5.1 - [Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
+5.2 - [FInalizar o Plano de carreira do Administrador - Azure](https://learn.microsoft.com/pt-br/collections/w1n3tymqjggp88) - [[TOP]]
 
 Siga para o preparatório para [Certificação AZ-305](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
