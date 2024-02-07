@@ -17,7 +17,7 @@
 6 - [Azure Cloud Native - Série de videos e PT-BR](https://www.microsoft.com/pt-br/events-hub/brazil/azure-cloud-native/?ocid=eml_pg384125_gdc_comm_mw&mkt_tok=MTU3LUdRRS0zODIAAAGJaTOVcbqWla1NmTzTuD8A33hMlO90BFHPICoC4mvhO5mCs6G4VRA3v9SpbUDs8pPKTnQgd98N3zhOvxvvpgaTly19lx9dEaovk3yC-8loQjsWDKvHVQ5hnQ) - [[Obrigatório finalizar]] <br>
  
  [Formação Redes](https://github.com/Wanderson304/Azure-Redes/wiki/1.0---Treinamentos) - OK<br>
- [Formação SQL Server Azure](https://github.com/Wanderson304/Azure-Databases/wiki/SQL-Server-Azure) <br>
+ [Formação SQL Server Azure](https://github.com/Wanderson304/Azure-Databases/wiki/SQL-Azure) <br>
 
  [ Certificação Azure Fundamentals Exame AZ-900 ](https://github.com/Wanderson304/Azure-Geral/wiki/2.0---Treinamentos) - **OK** <br>
 
