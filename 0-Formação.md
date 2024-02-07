@@ -42,6 +42,6 @@ Siga para o preparatório para [Certificação AZ-305](https://github.com/Wander
 **Outros**
 
 [AZ-104 Microsoft Azure Administrator Certification 2022](https://www.udemy.com/course/microsoft-certified-azure-administrator/) - **Preparatório Az-104 PT-BR**<br>
-[Microsoft Azure Infraestrutura - Curso Completo](https://www.youtube.com/watch?v=Xc-PRLIx-lQ&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=51) -[[Maratonar]]<br>
+[Microsoft Azure Infraestrutura - Curso Completo](https://www.udemy.com/course/azureinfraestrutura/) -[[Maratonar]]<br>
 [Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
 [AZ 104 Azure Administrator training course](https://www.youtube.com/watch?v=S69w6fqETeY) <br>
