@@ -41,7 +41,7 @@
 5.1 - [Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
 5.2 - [FInalizar o Plano de carreira do Administrador - Azure](https://learn.microsoft.com/pt-br/collections/w1n3tymqjggp88) - [[TOP]]
 
-Siga para o preparatório para [Certificação AZ-305](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+Siga para o preparatório para [Certificação AZ-104](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
 
 **Outros**
