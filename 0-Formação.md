@@ -29,20 +29,20 @@
 5.4 - [AZ-104 Microsoft Azure Administrator Certification 2023](https://www.udemy.com/course/microsoft-certified-azure-administrator/)<br>
 5.4 - [[PRACTICE TEST] AZ-104 Microsoft Azure Administrator w/ Labs](https://www.udemy.com/course/az-104-microsoft-azure-administrator-practice-test-questions/)<br>
 5.4 - [AZ-104 Microsoft Azure Administrator course with SIMULATIONS](https://www.udemy.com/course/az-104-microsoft-azure-administrator-course-with-simulations/)<br>
-5.3 - [Curso Ofcial Microaoft](https://learn.microsoft.com/pt-br/training/courses/az-104t00?wt.mc_id=studentamb_335523) - [[FAÇA ANTES DE TENTAR O EXAME]]<br>
  
+5.1 - [AZ-104 Microsoft Azure Administrator Certification 2022](https://www.udemy.com/course/microsoft-certified-azure-administrator/) - **Preparatório Az-104 PT-BR**<br>
+5.1 - [Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
+5.2 - [FInalizar o Plano de carreira do Administrador - Azure](https://learn.microsoft.com/pt-br/collections/w1n3tymqjggp88) - [[TOP]]
+
+5.3 - [Curso Ofcial Microaoft](https://learn.microsoft.com/pt-br/training/courses/az-104t00?wt.mc_id=studentamb_335523) - [[FAÇA ANTES DE TENTAR O EXAME]]<br>
+Siga para o preparatório para [Certificação AZ-104](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+
 **Avançado** <br>
 
 1 - [Microsoft AZ-303 / 300: Azure Architect Technologies](https://www.udemy.com/course/microsoft-az-300-azure-architect-technologies/) <br>
 2 - [Microsoft AZ-304 / 305: Azure Architect Design - UPDATED -2020](https://www.udemy.com/course/exam-az-microsoft-azure-exam-role1/) <br>
 3 - [Curso formação AZ-303 na TFTEC](https://www.tftec.com.br/programa_303.html) <br>
 4 - [CURSO OFICIAL AZ-305](https://learn.microsoft.com/pt-br/training/courses/az-305t00?wt.mc_id=studentamb_335523) - [[FAÇA ESSE CURSO ANTES DO EXAME]]
-
-5.1 - [AZ-104 Microsoft Azure Administrator Certification 2022](https://www.udemy.com/course/microsoft-certified-azure-administrator/) - **Preparatório Az-104 PT-BR**<br>
-5.1 - [Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
-5.2 - [FInalizar o Plano de carreira do Administrador - Azure](https://learn.microsoft.com/pt-br/collections/w1n3tymqjggp88) - [[TOP]]
-
-Siga para o preparatório para [Certificação AZ-104](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
 
 **Outros**
