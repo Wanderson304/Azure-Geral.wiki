@@ -1,6 +1,8 @@
 
 **Formação**
 
+[Doc Azure - Geral](https://learn.microsoft.com/pt-br/azure/?product=popular) <br>
+
 [Azure Status](https://status.azure.com/en-us/status) <br>
 [Imaginecup](https://imaginecup.microsoft.com/) <br>
 [Samples](https://learn.microsoft.com/en-us/samples/browse/) - Templates e exemplos de implantação<br>
