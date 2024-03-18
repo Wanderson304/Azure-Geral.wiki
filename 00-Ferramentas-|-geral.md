@@ -6,4 +6,5 @@
 [Azure Database Migration Service](https://azure.microsoft.com/en-us/products/database-migration/) - _Migração de Banco de Dados para nuvem_<br>
 [Azure App Service Migration Assistant](https://azure.microsoft.com/en-us/products/app-service/migration-tools/) - _Migração de Aplicações Web para nuvem_<br>
 [Cloud economics](https://azure.microsoft.com/pt-br/solutions/cloud-economics) - _Melhores praticas financeira de NUvem Azure_ <br>
+[AzViz](https://github.com/PrateekKumarSingh/AzViz) - Gerar desenho automático de arquitetura <br>
 
