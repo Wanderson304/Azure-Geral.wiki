@@ -26,11 +26,6 @@
 5.1 - [Como Implementar o Azure do ZERO | Guilherme Maia](https://www.youtube.com/watch?v=vsRIZ6Ez6-4) - **OK**<br>
 5.2 - [AZ-104 Administrator](https://www.youtube.com/watch?v=413zBdy_ocQ&list=PLBUNlq0o5irQ8xx7OpnF6dUH5Zfx_imUI) - **OK** <br>
 5.3 - [Microsoft Azure Infraestrutura - Curso Completo](https://www.udemy.com/course/azureinfraestrutura/) - ... <br>
-
-5.4 - [Microsoft Azure AZ-104 Azure Administrator + AZ-900](https://www.udemy.com/course/microsoft-azure-az-103-azure-administrator-associate/)<br>
-5.4 - [AZ-104 Microsoft Azure Administrator Certification 2023](https://www.udemy.com/course/microsoft-certified-azure-administrator/)<br>
-5.4 - [[PRACTICE TEST] AZ-104 Microsoft Azure Administrator w/ Labs](https://www.udemy.com/course/az-104-microsoft-azure-administrator-practice-test-questions/)<br>
-5.4 - [AZ-104 Microsoft Azure Administrator course with SIMULATIONS](https://www.udemy.com/course/az-104-microsoft-azure-administrator-course-with-simulations/)<br>
  
 5.1 - [AZ-104 Microsoft Azure Administrator Certification 2022](https://www.udemy.com/course/microsoft-certified-azure-administrator/) - **Preparatório Az-104 PT-BR**<br>
 5.2 - [FInalizar o Plano de carreira do Administrador - Azure](https://learn.microsoft.com/pt-br/collections/w1n3tymqjggp88) - [[TOP]]
@@ -42,8 +37,11 @@ Siga para o preparatório para [Certificação AZ-104](https://github.com/Wander
 **Avançado** <br>
 
 3 - [Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
-4 - [CURSO OFICIAL AZ-305](https://learn.microsoft.com/pt-br/training/courses/az-305t00?wt.mc_id=studentamb_335523) - [[FAÇA ESSE CURSO ANTES DO EXAME]]
-
+4.0 - [CURSO OFICIAL AZ-305](https://learn.microsoft.com/pt-br/training/courses/az-305t00?wt.mc_id=studentamb_335523) - [[FAÇA ESSE CURSO ANTES DO EXAME]]
+4.1 - [Microsoft Azure AZ-104 Azure Administrator + AZ-900](https://www.udemy.com/course/microsoft-azure-az-103-azure-administrator-associate/)<br>
+4.2 - [AZ-104 Microsoft Azure Administrator Certification 2023](https://www.udemy.com/course/microsoft-certified-azure-administrator/)<br>
+4.3 - [[PRACTICE TEST] AZ-104 Microsoft Azure Administrator w/ Labs](https://www.udemy.com/course/az-104-microsoft-azure-administrator-practice-test-questions/)<br>
+4.4 - [AZ-104 Microsoft Azure Administrator course with SIMULATIONS](https://www.udemy.com/course/az-104-microsoft-azure-administrator-course-with-simulations/)<br>
 
 **Outros**
 
