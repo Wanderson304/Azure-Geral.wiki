@@ -8,6 +8,7 @@
 [Samples](https://learn.microsoft.com/en-us/samples/browse/) - Templates e exemplos de implantação<br>
 [Site de planos de carreira - Oficial Microsoft](https://learn.microsoft.com/pt-br/training/career-paths/solution-architect) - [[TOP]] <br>
 [Comunidade Técnica - Meu Hub](https://techcommunity.microsoft.com/) - [Guia de grupos](https://developer.microsoft.com/pt-br/azure-tech-groups/overview)  - [[TOP]] <br>
+[Plano de carreira do Administrador – Coleção oficial do Microsoft Learn](https://learn.microsoft.com/pt-br/collections/w1n3tymqjggp88) <br>
 
 **Básica**
 
