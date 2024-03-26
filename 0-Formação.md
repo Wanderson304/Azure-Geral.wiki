@@ -28,7 +28,7 @@
 5.2 - [AZ-104 Administrator](https://www.youtube.com/watch?v=413zBdy_ocQ&list=PLBUNlq0o5irQ8xx7OpnF6dUH5Zfx_imUI) - **OK** <br>
 5.3 - [Microsoft Azure Infraestrutura - Curso Completo](https://www.udemy.com/course/azureinfraestrutura/) - ... <br>
  
-5.2 - [FInalizar o Plano de carreira do Administrador - Azure](https://learn.microsoft.com/pt-br/collections/w1n3tymqjggp88) - [[TOP]]
+5.2 - [Curso AZ-104T00-A: Microsoft Azure Administrator](https://learn.microsoft.com/pt-br/training/courses/az-104t00?ns-enrollment-type=Collection&ns-enrollment-id=w1n3tymqjggp88) - [[TOP]]
 
 5.3 - [Curso Ofcial Microaoft](https://learn.microsoft.com/pt-br/training/courses/az-104t00?wt.mc_id=studentamb_335523) - [[FAÇA ANTES DE TENTAR O EXAME]]<br>
 
