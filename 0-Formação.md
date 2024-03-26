@@ -30,9 +30,7 @@
  
 5.2 - [Curso AZ-104T00-A: Microsoft Azure Administrator](https://learn.microsoft.com/pt-br/training/courses/az-104t00?ns-enrollment-type=Collection&ns-enrollment-id=w1n3tymqjggp88) - [[TOP]]
 
-5.3 - [Curso Ofcial Microaoft](https://learn.microsoft.com/pt-br/training/courses/az-104t00?wt.mc_id=studentamb_335523) - [[FAÇA ANTES DE TENTAR O EXAME]]<br>
-
-Siga para o preparatório para [Certificação AZ-104](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+**Siga para o preparatório para** [Certificação AZ-104](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
 **Outros** <br>
 
