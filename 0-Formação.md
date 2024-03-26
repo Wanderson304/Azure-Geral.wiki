@@ -7,7 +7,7 @@
 [Imaginecup](https://imaginecup.microsoft.com/) <br>
 [Samples](https://learn.microsoft.com/en-us/samples/browse/) - Templates e exemplos de implantação<br>
 [Site de planos de carreira - Oficial Microsoft](https://learn.microsoft.com/pt-br/training/career-paths/solution-architect) - [[TOP]] <br>
-[Comunidade Técnica - Meu Hub](https://techcommunity.microsoft.com/) - [Guia de grupos](https://developer.microsoft.com/pt-br/azure-tech-groups/overview)  - [[TOP]] <br><br>
+[Comunidade Técnica - Meu Hub](https://techcommunity.microsoft.com/) - [Guia de grupos](https://developer.microsoft.com/pt-br/azure-tech-groups/overview)  - [[TOP]] <br>
 
 **Básica**
 
