@@ -7,6 +7,7 @@
 [Dicas e Truques Azure - oficial Microsoft](https://microsoft.github.io/AzureTipsAndTricks/blog/blog/tip288.html) - [[ Maratonar ]] <br>
 [Cloud Solution Architects](https://www.youtube.com/c/CloudSolutionArchitects) - [[Arquitetos Microsoft]]<br>
 [TFTEC](https://www.tftec.com.br/courses.html) <br>
+[Paddy Maddy](https://www.youtube.com/@PaddyMaddy26/playlists) - [[TOP]]<br>
 [Coopera_TI](https://www.youtube.com/@Coopera_TI) - [[TOP]]<br>
 [Azure Academy](azureacademy.com.br) <br>
 [Josue Vidal](https://www.youtube.com/@JosueVidal) <br>
