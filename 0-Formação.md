@@ -26,7 +26,7 @@
 
 5.1 - [Como Implementar o Azure do ZERO | Guilherme Maia](https://www.youtube.com/watch?v=vsRIZ6Ez6-4) - **OK**<br>
 5.2 - [AZ-104 Administrator](https://www.youtube.com/watch?v=413zBdy_ocQ&list=PLBUNlq0o5irQ8xx7OpnF6dUH5Zfx_imUI) - **OK** <br>
-5.3 - [Microsoft Azure Infraestrutura - Curso Completo](https://www.udemy.com/course/azureinfraestrutura/) - Aula 215 - ... <br>
+5.3 - [Microsoft Azure Infraestrutura - Curso Completo](https://www.udemy.com/course/azureinfraestrutura/) - Aula 224 - ... <br>
  
 5.2 - [Curso AZ-104T00-A: Microsoft Azure Administrator](https://learn.microsoft.com/pt-br/training/courses/az-104t00?ns-enrollment-type=Collection&ns-enrollment-id=w1n3tymqjggp88) - [[TOP]]
 
