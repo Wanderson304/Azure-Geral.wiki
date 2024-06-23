@@ -10,3 +10,6 @@
 
 [Como sincronizar seus usuários do Entra ID com seu AD Local - Soft Match x Hard Match](https://www.youtube.com/watch?v=24xdS658G80) <br>
 [Acesso Condicional - O guia definitivo para iniciantes](https://oceanleaf.ch/conditional-access-starter-guide/) <br>
+
+[Como configurar Connect Sync Cloud para Ambientes Híbridos no Microsoft 365](https://www.youtube.com/watch?v=-zeGa9Ybelc&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=3) - [[TOP]]<br>
+[Como configurar Write-back SSPR para ambientes híbridos no Microsoft 365](https://www.youtube.com/watch?v=IuZmiA-jFW0&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=1) <br>
