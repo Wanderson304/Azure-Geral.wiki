@@ -10,7 +10,7 @@
 [????]() <br>
 [????]() <br>
 
-Associado a [Gestão de Identidade Microsoft](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/Forma%C3%A7%C3%A3o) <br>
+Associado a [Gestão de Identidade Microsoft](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
 **Outros**
 
