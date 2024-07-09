@@ -5,7 +5,7 @@
 [Microsoft Entra device identity](https://learn.microsoft.com/en-us/entra/identity/devices/) <br>
 
 [Doc autenticação do Microsoft Entra](https://learn.microsoft.com/pt-br/entra/identity/authentication/) <br>
-[Doc Identidades gerenciadas para documentação de recursos do Azure](https://learn.microsoft.com/pt-br/entra/identity/authentication/overview-authentication) <br>
+[Doc Identidades gerenciadas para documentação de recursos do Azure](https://learn.microsoft.com/pt-br/entra/identity/managed-identities-azure-resources/) <br>
 
 
 **Outros**
