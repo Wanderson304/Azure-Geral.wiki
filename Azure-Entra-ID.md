@@ -3,7 +3,9 @@
 [Doc Geral Azure Entra](https://learn.microsoft.com/pt-br/entra/identity/) <br>
 [Doc Tecnica Azure Entra](https://learn.microsoft.com/pt-br/entra/fundamentals/whatis) <br>
 [Microsoft Entra device identity](https://learn.microsoft.com/en-us/entra/identity/devices/) <br>
+
 [Doc autenticação do Microsoft Entra](https://learn.microsoft.com/pt-br/entra/identity/authentication/) <br>
+[Doc Identidades gerenciadas para documentação de recursos do Azure](https://learn.microsoft.com/pt-br/entra/identity/authentication/overview-authentication) <br>
 
 
 **Outros**
