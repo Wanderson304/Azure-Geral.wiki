@@ -1,18 +1,19 @@
 
 **Sites e Blogs**
 
+[TFTEC](https://www.tftec.com.br/courses.html) - [[Escola]] <br>
+[Azure Academy](azureacademy.com.br) - [[Escola]]<br>
+
 [Comunidade Azure Oficial](https://docs.microsoft.com/en-us/answers/products/azure?product=compute) <br>
 [Knowledge](https://knowledge-junction.in/) - [[TOP]] <br>
 [Azure na Prática](https://www.youtube.com/c/AzurenaPr%C3%A1tica/playlists) <br>
 [Dicas e Truques Azure - oficial Microsoft](https://microsoft.github.io/AzureTipsAndTricks/blog/blog/tip288.html) - [[ Maratonar ]] <br>
 [Cloud Solution Architects](https://www.youtube.com/c/CloudSolutionArchitects) - [[Arquitetos Microsoft]]<br>
-[TFTEC](https://www.tftec.com.br/courses.html) <br>
 
 [Paddy Maddy](https://www.youtube.com/@PaddyMaddy26/playlists) - [[TOP]]<br>
 [Travis Roberts](https://www.youtube.com/@Ciraltos/playlists) - [[Ajuda com competencia de POwer Automation]]<br>
 
 [Coopera_TI](https://www.youtube.com/@Coopera_TI) - [[TOP]]<br>
-[Azure Academy](azureacademy.com.br) <br>
 [Josue Vidal](https://www.youtube.com/@JosueVidal) <br>
 [Academiams](https://www.academiams.com.br/start) <br>
 [Cursos Zecanunes](https://cursos.zecanunes.com.br/courses/?type=my-courses)
