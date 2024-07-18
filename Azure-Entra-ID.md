@@ -7,6 +7,7 @@
 [Doc autenticação do Microsoft Entra](https://learn.microsoft.com/pt-br/entra/identity/authentication/) <br>
 [Doc Identidades gerenciadas para documentação de recursos do Azure](https://learn.microsoft.com/pt-br/entra/identity/managed-identities-azure-resources/) <br>
 [Doc Prepare-se para a sincronização de identidade com o Microsoft 365](https://learn.microsoft.com/en-us/training/modules/prepare-synchronization-microsoft-365/) <br>
+[Determine o modelo de identidade do usuário para sua organização](https://learn.microsoft.com/pt-br/training/modules/manage-accounts-licenses-microsoft-365/2-determine-user-identity-model) <br>
 
 
 **Outros**
