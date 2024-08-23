@@ -9,7 +9,6 @@
 [Doc Prepare-se para a sincronização de identidade com o Microsoft 365](https://learn.microsoft.com/en-us/training/modules/prepare-synchronization-microsoft-365/) <br>
 [Determine o modelo de identidade do usuário para sua organização](https://learn.microsoft.com/pt-br/training/modules/manage-accounts-licenses-microsoft-365/2-determine-user-identity-model) <br>
 
-
 **Outros**
 
 [Como sincronizar seus usuários do Entra ID com seu AD Local - Soft Match x Hard Match](https://www.youtube.com/watch?v=24xdS658G80) <br>
@@ -17,3 +16,4 @@
 
 [Como configurar Connect Sync Cloud para Ambientes Híbridos no Microsoft 365](https://www.youtube.com/watch?v=-zeGa9Ybelc&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=3) - [[TOP]]<br>
 [Como configurar Write-back SSPR para ambientes híbridos no Microsoft 365](https://www.youtube.com/watch?v=IuZmiA-jFW0&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=1) <br>
+[Azure App Registration](https://docs.displagent.io/setup/azure-app-registration) <br>
