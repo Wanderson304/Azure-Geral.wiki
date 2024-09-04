@@ -32,7 +32,7 @@
 
 [ROTEIRO AZ-104T00-A: Microsoft Azure Administrator](https://learn.microsoft.com/pt-br/training/courses/az-104t00?ns-enrollment-type=Collection&ns-enrollment-id=w1n3tymqjggp88)  <br>
 
-5.2.1 - [AZ-104: pré-requisitos para administradores do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-administrator-prerequisites/) - ... <br>
+5.2.1 - [AZ-104: pré-requisitos para administradores do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-administrator-prerequisites/) - [PAREI AQUI](???) <br>
 5.2.2 - [AZ-104: gerenciar identidades e a governança no Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-identities-governance/) <br>
 5.2.3 - [AZ-104: configurar e gerenciar redes virtuais para administradores do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-virtual-networks/) <br>
 5.2.4 - [AZ-104: implementar e gerenciar o armazenamento no Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-storage/) <br>
