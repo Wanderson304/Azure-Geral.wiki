@@ -3,6 +3,8 @@
 
 [Doc Azure - Geral](https://learn.microsoft.com/pt-br/azure/?product=popular) <br>
 
+Associado [Azure-Developer](https://github.com/Wanderson304/Azure-Developer/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br.
+
 [Azure Status](https://status.azure.com/en-us/status) <br>
 [Imaginecup](https://imaginecup.microsoft.com/) <br>
 [Samples](https://learn.microsoft.com/en-us/samples/browse/) - Templates e exemplos de implantação<br>
