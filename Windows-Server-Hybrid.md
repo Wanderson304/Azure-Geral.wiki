@@ -1,15 +1,23 @@
-**Administering Windows Server Hybrid**
+**Certificação**
 
-[Doc ]()
+**Microsoft Certified: Windows Server Hybrid Administrator Associate**
 
 Associado a [Windows Server](https://github.com/Wanderson304/Windows-Server/wiki/0.0-Treinamentos) <br>
 Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
+[Curso de Certificação Windows Server Hybrid Administrator Associate Preparatório para os exames AZ-800 e AZ-801](https://tioinaldo.com/cursos/az800-az801/) <br>
+
+**Exame Administering Windows Server Hybrid**
+
+[Doc ]()
+
+
+[Guia de estudos](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-800) <br>
+[Exame AZ-800](https://docs.microsoft.com/en-us/learn/certifications/exams/az-800) <br>
+
 [Instalando o Active Directory - Série AZ-800/01](https://www.youtube.com/watch?v=12nc61_2V7s) <br>
 [Adicionando um segundo AD e gerenciando as FSMOs - Série AZ-800/02](https://www.youtube.com/watch?v=rsMm762GLcI) <br>
 [Relação de confiança no Active Directory - Série AZ-800/03](https://www.youtube.com/watch?v=IH5xIE6djNI) <br>
-
-[Curso de Certificação Windows Server Hybrid Administrator Associate Preparatório para os exames AZ-800 e AZ-801](https://tioinaldo.com/cursos/az800-az801/) <br>
 
 [AZ 800 Administering Windows Server Hybrid Core Infrastructure Full Course](https://www.youtube.com/watch?v=RHZh5PsixNo) <br>
 [AZ 800 Administering Windows Server Hybrid Core Infrastructure - Part 1](https://www.youtube.com/watch?v=hS5ai6SGY6c) <br>
@@ -23,17 +31,6 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 [AZ 801 Configuring Windows Server Hybrid Advanced Services Day 3](https://www.youtube.com/watch?v=O9wNetTvTf8) <br>
 [AZ 801 Configuring Windows Server Hybrid Advanced Services Day 4](https://www.youtube.com/watch?v=CIac_0tw1LI) <br>
 
-==============================================================================
-
-**Certificação**
-
-**Microsoft Certified: Windows Server Hybrid Administrator Associate**
-
-**Exame Administering Windows Server Hybrid Core Infrastructure**
-
-[Guia de estudos](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-800) <br>
-[Exame AZ-800](https://docs.microsoft.com/en-us/learn/certifications/exams/az-800) <br>
-
 0 - [Curso AZ-800T00--A: como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/training/courses/az-800t00) <br>
 1 - [Manage Windows Servers and workloads in a hybrid environment](https://docs.microsoft.com/en-us/learn/paths/manage-windows-servers-workloads-hybrid-environment/) <br>
 2 - [Manage virtualization and containers in a hybrid environment](https://docs.microsoft.com/en-us/learn/paths/manage-virtualization-containers-hybrid-environment/) <br>
@@ -45,7 +42,7 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 [AZ-800 Course Administering Windows Server Hybrid Core Inf.](https://www.udemy.com/course/az-800-course-administering-windows-server-hybrid-core-inf/) <br> 
 
 [SIMULADOS](https://www.udemy.com/course/passe-no-az-800-simulados-az800-windows-server-hybrid-adm/) <br>
-[[SIGA PARA CERTIFICAÇÃO]]
+[[SIGA PARA O EXAME]]
 
 **Exame Configuring Windows Server Hybrid Advanced Services**
 
@@ -62,7 +59,8 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 [AZ-801 : Configuring Windows Server Hybrid Adv Services Test](https://www.udemy.com/course/configuring-windows-server-hybrid-adv-services-test/) <br>
 
 [SIMULADOS](https://www.udemy.com/course/passe-no-az-801-configuring-windows-server-hybrid-advanced/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.PT_cc.BR&utm_term=_._ag_114148736799_._ad_658067503872_._de_c_._dm__._pl__._ti_dsa-390605881331_._li_1031811_._pd__._&gad_source=1&gclid=CjwKCAiA_OetBhAtEiwAPTeQZ6J66dUvs5dSzj5jXUmobCEg9GgYDB2JGUT03ovXX3QqkXdc_uXULBoCY08QAvD_BwE) <br>
-[[SIGA PARA CERTIFICAÇÃO]]
+
+[[SIGA PARA O EXAME]]
 
 **Outros**
 
