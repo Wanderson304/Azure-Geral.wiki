@@ -22,3 +22,4 @@
 [Como configurar Connect Sync Cloud para Ambientes Híbridos no Microsoft 365](https://www.youtube.com/watch?v=-zeGa9Ybelc&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=3) - [[TOP]]<br>
 [Como configurar Write-back SSPR para ambientes híbridos no Microsoft 365](https://www.youtube.com/watch?v=IuZmiA-jFW0&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=1) <br>
 [Azure App Registration](https://docs.displagent.io/setup/azure-app-registration) <br>
+[COMO DESATIVAR Entra ID Connect - Desativar Sincronização](https://www.youtube.com/watch?v=TXZl0_mW_28&list=PLFajyb7NamFBVdBkYsdaaEMYqjLFxR70x&index=4) - [[TOP]] <br>
