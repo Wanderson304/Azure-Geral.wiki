@@ -37,7 +37,7 @@ Associado a [Azure-SDK-for-Python](https://github.com/Wanderson304/Azure-SDK-for
 
 [ROTEIRO AZ-104T00-A: Microsoft Azure Administrator](https://learn.microsoft.com/pt-br/training/courses/az-104t00?ns-enrollment-type=Collection&ns-enrollment-id=w1n3tymqjggp88)  <br>
 
-5.2.1 - [AZ-104: pré-requisitos para administradores do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-administrator-prerequisites/) - [PAREI AQUI](https://learn.microsoft.com/pt-br/training/modules/bash-introduction/6-exercise-filter-cli-output) - ... <br>
+5.2.1 - [AZ-104: pré-requisitos para administradores do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-administrator-prerequisites/) - [PAREI AQUI](https://learn.microsoft.com/pt-br/training/modules/introduction-to-powershell/) - ... <br>
 5.2.1 - [Maratona Entra ID](https://www.youtube.com/playlist?list=PL8wOnGMkSNmQuyjmXiQJVH_PzrnN0iPMi) <br>
 5.2.2 - [AZ-104: gerenciar identidades e a governança no Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-identities-governance/) <br>
 5.2.3 - [AZ-104: configurar e gerenciar redes virtuais para administradores do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-virtual-networks/) <br>
