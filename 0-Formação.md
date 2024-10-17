@@ -20,7 +20,7 @@ Associado a [Azure-SDK-for-Python](https://github.com/Wanderson304/Azure-SDK-for
 1 - [Fundamentos do Microsoft Azure - Curso 10979](https://www.academiams.com.br/course?courseid=fundamentos-do-microsoft-azure-curso-10979) - **OK** <br>
 2 - [Azure Administrator Associate - AZ-104](https://www.academiams.com.br/course?courseid=azure-administrator-associatee) - **OK**<br>
 3 - [Implementando e Gerenciando Máquinas no Azure](https://www.udemy.com/course/az-100t03-implementando-e-gerenciando-maquinas-virtuais/) - **OK**<br>
-4 - [Monitorando o Microsoft Azure](https://www.udemy.com/course/monitorando-o-microsoft-azure/) - **OK** <br>
+4 - [Monitorando o Microsoft Azure](https://www.youtube.com/watch?v=bz9XdoBEOG0&list=PL8wOnGMkSNmQuyjmXiQJVH_PzrnN0iPMi) - **OK** <br>
 5 - [Como Implementar o Azure do ZERO | Guilherme Maia](https://www.youtube.com/watch?v=vsRIZ6Ez6-4) - OK <br>
 6 - [Azure Cloud Native - Série de videos e PT-BR](https://www.microsoft.com/pt-br/events-hub/brazil/azure-cloud-native/?ocid=eml_pg384125_gdc_comm_mw&mkt_tok=MTU3LUdRRS0zODIAAAGJaTOVcbqWla1NmTzTuD8A33hMlO90BFHPICoC4mvhO5mCs6G4VRA3v9SpbUDs8pPKTnQgd98N3zhOvxvvpgaTly19lx9dEaovk3yC-8loQjsWDKvHVQ5hnQ) - [[Obrigatório finalizar]] <br>
  
