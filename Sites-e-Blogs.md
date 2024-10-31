@@ -4,6 +4,7 @@
 [TFTEC](https://www.tftec.com.br/courses.html) - [[Escola]] <br>
 [Josué Vidal](https://www.youtube.com/c/Josu%C3%A9Vidal) - [[Escola]]<br>
 [Azure Academy](azureacademy.com.br) - [[Escola]]<br>
+[Tio Inaldo](https://tioinaldo.com/cursos/) - [[Escola]]<br>
 
 [Comunidade Azure Oficial](https://docs.microsoft.com/en-us/answers/products/azure?product=compute) <br>
 [Knowledge](https://knowledge-junction.in/) - [[TOP]] <br>
