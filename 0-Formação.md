@@ -47,6 +47,8 @@ Associado a [Azure-SDK-for-Python](https://github.com/Wanderson304/Azure-SDK-for
 
 **Siga para o preparatório para** [Certificação AZ-104](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
+Siga para formação de [Banco de Dados](https://github.com/Wanderson304/Azure-Databases/wiki/0---Forma%C3%A7%C3%A3o) <br>
+
 **Outros** <br>
 
 3.0 - [Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
