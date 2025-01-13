@@ -1,6 +1,7 @@
 **Azure migração AWS - Azure**
 
-[Documentação das Migrações para Azure](https://docs.microsoft.com/pt-br/azure/migrate/) <br>
+[Doc das Migrações para Azure](https://docs.microsoft.com/pt-br/azure/migrate/) <br>
+[Doc Migrar VM Hyper-V para o Azure](https://learn.microsoft.com/pt-br/azure/migrate/tutorial-migrate-hyper-v?tabs=UI) <br>
 
 1 - [Azure Migration Center](https://azure.microsoft.com/pt-br/migration/) <br>
 2 - [Como migrar](https://azure.microsoft.com/pt-br/migration/migration-journey/) <br>
