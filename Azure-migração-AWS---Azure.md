@@ -26,4 +26,6 @@
 **Outros**
 
 [Mover uma VM Windows do Amazon AWS (Web Services) para uma máquina virtual do Azure](https://docs.microsoft.com/pt-br/azure/virtual-machines/windows/aws-to-azure) <br>
+[Azure Migrate Migrando VMs do seu Hyper V local para o Azure](https://www.youtube.com/watch?v=KL_k5_8ILys) <br>
+[Migrando VM's para a nuvem com o Azure Migrate!](https://www.youtube.com/watch?v=GXFnPRrE7nQ&t=1399s) <br>
 
