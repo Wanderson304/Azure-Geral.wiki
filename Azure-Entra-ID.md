@@ -10,10 +10,6 @@
 [Doc Prepare-se para a sincronização de identidade com o Microsoft 365](https://learn.microsoft.com/en-us/training/modules/prepare-synchronization-microsoft-365/) <br>
 [Determine o modelo de identidade do usuário para sua organização](https://learn.microsoft.com/pt-br/training/modules/manage-accounts-licenses-microsoft-365/2-determine-user-identity-model) <br>
 
-[????]() <br>
-[????]() <br>
-[????]() <br>
-
 **Outros**
 
 [Minicurso Active Directory #06 Sincronizando o AD com o a Nuvem do Azure](https://www.youtube.com/watch?v=TXZl0_mW_28&list=PLFajyb7NamFBVdBkYsdaaEMYqjLFxR70x&index=3) <BR>
