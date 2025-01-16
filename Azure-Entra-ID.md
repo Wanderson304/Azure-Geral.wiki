@@ -20,4 +20,4 @@
 [Como configurar Write-back SSPR para ambientes híbridos no Microsoft 365](https://www.youtube.com/watch?v=IuZmiA-jFW0&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=1) <br>
 [Azure App Registration](https://docs.displagent.io/setup/azure-app-registration) <br>
 [COMO DESATIVAR Entra ID Connect - Desativar Sincronização](https://www.youtube.com/watch?v=TXZl0_mW_28&list=PLFajyb7NamFBVdBkYsdaaEMYqjLFxR70x&index=4) - [[TOP]] <br>
-[Entra ID - Porque, quando e como atualizar o Entra Connect](https://www.youtube.com/watch?v=4NleZXDREZ8&list=PL8wOnGMkSNmQuyjmXiQJVH_PzrnN0iPMi&index=5) <br>
+[Entra ID - Porque, quando e como atualizar o Entra Connect](https://www.youtube.com/watch?v=4NleZXDREZ8&list=PL8wOnGMkSNmQuyjmXiQJVH_PzrnN0iPMi&index=5) - [[TOP]]<br>
