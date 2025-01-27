@@ -31,7 +31,7 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 [AZ 801 Configuring Windows Server Hybrid Advanced Services Day 3](https://www.youtube.com/watch?v=O9wNetTvTf8) <br>
 [AZ 801 Configuring Windows Server Hybrid Advanced Services Day 4](https://www.youtube.com/watch?v=CIac_0tw1LI) <br>
 
-0 - [Curso AZ-800T00--A: como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/training/courses/az-800t00) <br>
+
 1 - [Manage Windows Servers and workloads in a hybrid environment](https://docs.microsoft.com/en-us/learn/paths/manage-windows-servers-workloads-hybrid-environment/) <br>
 2 - [Manage virtualization and containers in a hybrid environment](https://docs.microsoft.com/en-us/learn/paths/manage-virtualization-containers-hybrid-environment/) <br>
 3 - [Implement and operate an on-premises and hybrid networking infrastructure](https://docs.microsoft.com/en-us/learn/paths/implement-operate-premises-hybrid/) <br>
