@@ -41,7 +41,8 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 
 [AZ-800 Course Administering Windows Server Hybrid Core Inf.](https://www.udemy.com/course/az-800-course-administering-windows-server-hybrid-core-inf/) <br> 
 
-[SIMULADOS](https://www.udemy.com/course/passe-no-az-800-simulados-az800-windows-server-hybrid-adm/) <br>
+[SIMULADOS I](https://www.udemy.com/course/simulado-az-800-administrar-a-infraestrutura-hibrido-ptb/?couponCode=KEEPLEARNINGBR) <br>
+[Simulado II](https://www.udemy.com/course/desafio-az-800-administracao-do-windows-server-hybrid-core/?couponCode=KEEPLEARNINGBR) <br>
 
 [[SIGA PARA O EXAME]]
 
