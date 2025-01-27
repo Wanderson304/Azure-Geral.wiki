@@ -51,8 +51,6 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 [Guia de estudos](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-801) <br>
 [Exame AZ-801](https://docs.microsoft.com/en-us/learn/certifications/exams/az-801) <br>
 
-0 - [Curso AZ-801T00--A: configurar serviços avançados híbridos do Windows Server](https://learn.microsoft.com/pt-br/training/courses/az-801t00) <br>
-1 - [Secure Windows Server on-premises and hybrid infrastructures](https://docs.microsoft.com/en-us/learn/paths/secure-windows-server-premises-hybrid-infrastructures/) <br>
 2 - [Implement Windows Server high availability](https://docs.microsoft.com/en-us/learn/paths/implement-windows-server-high-availability/) <br>
 3 - [Implement disaster recovery in Windows Server on-premises and hybrid environments](https://docs.microsoft.com/en-us/learn/paths/implement-disaster-recovery-windows-server-premises/) <br>
 4 - [Migrate servers and workloads in on-premises and hybrid environments](https://docs.microsoft.com/en-us/learn/paths/migrate-servers-workloads-premises-hybrid-environments/) <br>
