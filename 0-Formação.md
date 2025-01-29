@@ -2,6 +2,7 @@
 **Formação**
 
 [Doc Azure - Geral](https://learn.microsoft.com/pt-br/azure/?product=popular) <br>
+[Demonstração virtual de um Data center Azure](https://news.microsoft.com/stories/microsoft-datacenter-tour/) <br>
 
 Associado a [Azure Geral](https://github.com/Wanderson304/Azure-Geral/wiki/0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Azure-Governanca](https://github.com/Wanderson304/Azure-Governanca/wiki/0%E2%80%90-Forma%C3%A7%C3%A3o) <br>
