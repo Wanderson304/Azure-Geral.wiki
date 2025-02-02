@@ -1,7 +1,5 @@
 **Azure AD - App Empresarias**
 
-[Doc Enterprise Aplication](https://docs.microsoft.com/pt-br/azure/active-directory/manage-apps/add-application-portal) <br>
-[Guia de início rápido: Adicionar um aplicativo empresarial](https://docs.microsoft.com/pt-br/azure/active-directory/manage-apps/add-application-portal) <br> 
-
+[Home](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/2.1-%E2%80%90-Enterprise-Application/_edit) <br>
 
 **Outros**
