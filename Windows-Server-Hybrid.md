@@ -52,13 +52,14 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 
 [AZ-801 : Configuring Windows Server Hybrid Adv Services Test](https://www.udemy.com/course/configuring-windows-server-hybrid-adv-services-test/) <br>
 
-[SIMULADOS I](https://www.udemy.com/course/passe-no-az-801-configuring-windows-server-hybrid-advanced/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.PT_cc.BR&utm_term=_._ag_114148736799_._ad_658067503872_._de_c_._dm__._pl__._ti_dsa-390605881331_._li_1031811_._pd__._&gad_source=1&gclid=CjwKCAiA_OetBhAtEiwAPTeQZ6J66dUvs5dSzj5jXUmobCEg9GgYDB2JGUT03ovXX3QqkXdc_uXULBoCY08QAvD_BwE) <br>
-[SIMULADO 2](https://www.udemy.com/course/simulado-az-801-config-servico-avancado-hibrido-windowsptb/?srsltid=AfmBOooLHqCR-19bnXA4tCd20D4Q_dFKsal7zUD7rReQy2Khdv-inRW3&couponCode=2021PM25) <br>
 
 [AZ 801: Configuring Windows Server Hybrid Advanced Services (Free training)](https://www.youtube.com/watch?v=eufC11Fit4o) <br>
 [AZ 801 Configuring Windows Server Hybrid Advanced Services Day 2](https://www.youtube.com/watch?v=9M9iZubwM_4) <br>
 [AZ 801 Configuring Windows Server Hybrid Advanced Services Day 3](https://www.youtube.com/watch?v=O9wNetTvTf8) <br>
 [AZ 801 Configuring Windows Server Hybrid Advanced Services Day 4](https://www.youtube.com/watch?v=CIac_0tw1LI) <br>
+
+[SIMULADOS I](https://www.udemy.com/course/passe-no-az-801-configuring-windows-server-hybrid-advanced/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.PT_cc.BR&utm_term=_._ag_114148736799_._ad_658067503872_._de_c_._dm__._pl__._ti_dsa-390605881331_._li_1031811_._pd__._&gad_source=1&gclid=CjwKCAiA_OetBhAtEiwAPTeQZ6J66dUvs5dSzj5jXUmobCEg9GgYDB2JGUT03ovXX3QqkXdc_uXULBoCY08QAvD_BwE) <br>
+[SIMULADO 2](https://www.udemy.com/course/simulado-az-801-config-servico-avancado-hibrido-windowsptb/?srsltid=AfmBOooLHqCR-19bnXA4tCd20D4Q_dFKsal7zUD7rReQy2Khdv-inRW3&couponCode=2021PM25) <br>
 
 [[SIGA PARA O EXAME]]
 
