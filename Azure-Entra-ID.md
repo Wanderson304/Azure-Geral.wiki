@@ -22,3 +22,4 @@
 [COMO DESATIVAR Entra ID Connect - Desativar Sincronização - I](https://www.youtube.com/watch?v=TXZl0_mW_28&list=PLFajyb7NamFBVdBkYsdaaEMYqjLFxR70x&index=4) - [[TOP]] <br>
 [COMO DESATIVAR Entra ID Connect - Desativar Sincronização - II](https://www.youtube.com/watch?v=4NleZXDREZ8&list=PL8wOnGMkSNmQuyjmXiQJVH_PzrnN0iPMi&index=5&t=2122s) - [[TOP]] - Em 42:00<br>
 [Entra ID - Porque, quando e como atualizar o Entra Connect](https://www.youtube.com/watch?v=4NleZXDREZ8&list=PL8wOnGMkSNmQuyjmXiQJVH_PzrnN0iPMi&index=5) - [[TOP]]<br>
+[Como migrar os métodos de autenticação legados do MFA e SSPR no Azure](https://www.youtube.com/watch?v=-ak6fIgS2P4) <br>
