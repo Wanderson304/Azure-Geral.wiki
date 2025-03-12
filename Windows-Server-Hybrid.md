@@ -32,9 +32,6 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 4 - [Configure storage and file services](https://docs.microsoft.com/en-us/learn/paths/configure-storage-file-services/) <br>
 5 - [Deploy and manage identity infrastructure](https://docs.microsoft.com/en-us/learn/paths/deploy-manage-identity-infrastructure/) <br>
 
-
-[AZ-800 Course Administering Windows Server Hybrid Core Inf.](https://www.udemy.com/course/az-800-course-administering-windows-server-hybrid-core-inf/) <br> 
-
 [SIMULADOS I](https://www.udemy.com/course/simulado-az-800-administrar-a-infraestrutura-hibrido-ptb/?couponCode=KEEPLEARNINGBR) <br>
 [Simulado II](https://www.udemy.com/course/desafio-az-800-administracao-do-windows-server-hybrid-core/?couponCode=KEEPLEARNINGBR) <br>
 
