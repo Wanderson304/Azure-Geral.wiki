@@ -60,3 +60,7 @@ Siga para formação de [Banco de Dados](https://github.com/Wanderson304/Azure-D
 4.3 - [[PRACTICE TEST] AZ-104 Microsoft Azure Administrator w/ Labs](https://www.udemy.com/course/az-104-microsoft-azure-administrator-practice-test-questions/)<br>
 4.4 - [AZ-104 Microsoft Azure Administrator course with SIMULATIONS](https://www.udemy.com/course/az-104-microsoft-azure-administrator-course-with-simulations/)<br>
 
+**Cursos em Observação**
+
+[FORMAÇÃO AZURE EXPERT 3.0](https://lp.guilhermemaia.com/inscricoes-formacao-azureexpert3) <br>
+[Assinatura TFTEC]() <br>
