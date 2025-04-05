@@ -27,3 +27,4 @@ Assciado a [Gestao de Identidade Microsoft](https://github.com/Wanderson304/GSI-
 [Entra ID - Porque, quando e como atualizar o Entra Connect](https://www.youtube.com/watch?v=4NleZXDREZ8&list=PL8wOnGMkSNmQuyjmXiQJVH_PzrnN0iPMi&index=5) - [[TOP]]<br>
 [Como migrar os métodos de autenticação legados do MFA e SSPR no Azure](https://www.youtube.com/watch?v=-ak6fIgS2P4) <br>
 [Evite a exclusão permanente de objetos no Microsoft Entra ID](https://www.youtube.com/watch?v=SmBQ7hzsRew) <br>
+[Como Realizar Revisões de Acesso com Eficiência no Microsoft Azure](https://www.youtube.com/watch?v=XM5rTX0BD4Q&t=10s) <br>
