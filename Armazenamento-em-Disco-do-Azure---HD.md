@@ -6,6 +6,7 @@
 
 [Gerenciamento do Ciclo de vida do Armazenamento BLOBs do Azure](https://www.youtube.com/watch?v=HLQupeR7rb4) <br>
 [Migração de File Server para Cloud com o Azure File Sync](https://www.youtube.com/watch?v=_0_PywegFdQ) <br>
+[Configuração de discos gerenciados (Managed Disks) no Azure](https://pti.ao/configuracao-de-discos-gerenciados-managed-disks-no-azure/) <br>
 
 **Outros**
 
