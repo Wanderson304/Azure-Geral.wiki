@@ -2,6 +2,8 @@
 
 [Doc Geral Azure Entra](https://learn.microsoft.com/pt-br/entra/identity/) <br>
 [Doc Tecnica Azure Entra](https://learn.microsoft.com/pt-br/entra/fundamentals/whatis) <br>
+[Limites de serviço e restrições do Microsoft Entra ID](https://learn.microsoft.com/pt-br/entra/identity/users/directory-service-limits-restrictions) <br>
+
 [Microsoft Entra device identity](https://learn.microsoft.com/en-us/entra/identity/devices/) <br>
 [Microsoft Entra Connect Health](https://learn.microsoft.com/pt-br/entra/identity/hybrid/connect/whatis-azure-ad-connect) - [[Ferramenta]] <br>
 
