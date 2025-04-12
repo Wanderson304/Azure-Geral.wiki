@@ -45,7 +45,7 @@ Associado a [Azure-SDK-for-Python](https://github.com/Wanderson304/Azure-SDK-for
 5.2.4 - [AZ-104: implementar e gerenciar o armazenamento no Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-storage/) <br>
 5.2.5 - [AZ-104: implantar e gerenciar os recursos de computação do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-compute-resources/) <br>
 5.2.6- [AZ-104: monitorar e fazer backup de recursos do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-monitor-backup-resources/) <br>
-5.2.7 - [AZ-104 - Formação Guilherme Maia](https://dashboard.kiwify.com.br/course/premium/c3b5e772-56d7-4a1f-a8fd-225bb038a940?mod=376e15fe-3ef3-466b-9ff6-20c9ff487eb9&sec=346d9649-d3e5-4ea0-9dfa-b123f85335fc&lesson=87c60599-3175-4843-8839-545cf0cda0ee) <br>
+5.2.7 - [AZ-104 - Formação Guilherme Maia](https://dashboard.kiwify.com.br/course/premium/c3b5e772-56d7-4a1f-a8fd-225bb038a940?mod=376e15fe-3ef3-466b-9ff6-20c9ff487eb9&sec=346d9649-d3e5-4ea0-9dfa-b123f85335fc&lesson=87c60599-3175-4843-8839-545cf0cda0ee) - Módulo 03 / Aula 03 - ... <br>
 
 **Siga para o preparatório para** [Certificação AZ-104](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
