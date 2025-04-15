@@ -38,3 +38,4 @@ Associado a [Windows Server Hybrid](https://github.com/Wanderson304/Azure-Geral/
 **Outros**
 
 [PowerShell Basics: How to Force AzureAD Connect to Sync](https://techcommunity.microsoft.com/blog/itopstalkblog/powershell-basics-how-to-force-azuread-connect-to-sync/887043) <br>
+[IDFIX](https://github.com/microsoft/idfix/blob/master/MSIs/IdFix.Setup.2.4.0.0.msi) - Tool Encontrar itens duPlicaos antes da migração para Entra ID <br>
