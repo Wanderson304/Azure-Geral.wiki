@@ -36,8 +36,6 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 [SIMULADOS I](https://www.udemy.com/course/simulado-az-800-administrar-a-infraestrutura-hibrido-ptb/?couponCode=KEEPLEARNINGBR) <br>
 [Simulado II](https://www.udemy.com/course/desafio-az-800-administracao-do-windows-server-hybrid-core/?couponCode=KEEPLEARNINGBR) <br>
 
-[[SIGA PARA O EXAME]]
-
 **Exame Configuring Windows Server Hybrid Advanced Services**
 
 [Guia de estudos](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-801) <br>
@@ -59,7 +57,8 @@ Associado a [Certificação Azure](https://github.com/Wanderson304/Azure-Geral/w
 [SIMULADOS I](https://www.udemy.com/course/passe-no-az-801-configuring-windows-server-hybrid-advanced/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.PT_cc.BR&utm_term=_._ag_114148736799_._ad_658067503872_._de_c_._dm__._pl__._ti_dsa-390605881331_._li_1031811_._pd__._&gad_source=1&gclid=CjwKCAiA_OetBhAtEiwAPTeQZ6J66dUvs5dSzj5jXUmobCEg9GgYDB2JGUT03ovXX3QqkXdc_uXULBoCY08QAvD_BwE) <br>
 [SIMULADO 2](https://www.udemy.com/course/simulado-az-801-config-servico-avancado-hibrido-windowsptb/?srsltid=AfmBOooLHqCR-19bnXA4tCd20D4Q_dFKsal7zUD7rReQy2Khdv-inRW3&couponCode=2021PM25) <br>
 
-[[SIGA PARA O EXAME]]
+[VOLTE PARA O ROTEIRO DE SERTIFICAÇÃO](https://github.com/Wanderson304/Windows-Server/wiki/1.0.1-Forma%C3%A7%C3%A3o-Avan%C3%A7ada) <br>
+
 
 **Outros**
 
