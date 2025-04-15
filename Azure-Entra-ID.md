@@ -8,6 +8,7 @@
 [Microsoft Entra Connect Health](https://learn.microsoft.com/pt-br/entra/identity/hybrid/connect/whatis-azure-ad-connect) - [[Ferramenta]] <br>
 
 Assciado a [Gestao de Identidade Microsoft](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+Associado a [Windows Server Hybrid](https://github.com/Wanderson304/Azure-Geral/wiki/Windows-Server-Hybrid) <br>
 
 [Doc autenticação do Microsoft Entra](https://learn.microsoft.com/pt-br/entra/identity/authentication/) <br>
 [Doc Identidades gerenciadas para documentação de recursos do Azure](https://learn.microsoft.com/pt-br/entra/identity/managed-identities-azure-resources/) <br>
