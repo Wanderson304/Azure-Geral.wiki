@@ -40,4 +40,5 @@ Associado a [Windows Server Hybrid](https://github.com/Wanderson304/Azure-Geral/
 [PowerShell Basics: How to Force AzureAD Connect to Sync](https://techcommunity.microsoft.com/blog/itopstalkblog/powershell-basics-how-to-force-azuread-connect-to-sync/887043) <br>
 [IDFIX](https://microsoft.github.io/idfix/Step%202%20-%20Install%20IdFix/) - Diagnosticar Encontrar itens duPlicados  em uma migração para Entra ID <br>
 
-O melhor modelo de sincronização é o **Password Hash Synchronization** 
+O melhor modelo de sincronização é o **Password Hash Synchronization** <br>
+Ele guarda o Rash de senha na Nuvem e não depende o AD Local para realizar Login.
