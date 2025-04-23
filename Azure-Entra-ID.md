@@ -37,6 +37,7 @@ Associado a [Windows Server Hybrid](https://github.com/Wanderson304/Azure-Geral/
 
 **Outros**
 
+[Sync Azure AD With PowerShell](https://www.easy365manager.com/sync-azure-ad-with-powershell/) <br>
 [PowerShell Basics: How to Force AzureAD Connect to Sync](https://techcommunity.microsoft.com/blog/itopstalkblog/powershell-basics-how-to-force-azuread-connect-to-sync/887043) <br>
 [IDFIX](https://microsoft.github.io/idfix/Step%202%20-%20Install%20IdFix/) - Diagnosticar Encontrar itens duPlicados  em uma migração para Entra ID <br>
 
