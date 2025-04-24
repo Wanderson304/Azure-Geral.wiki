@@ -40,14 +40,17 @@ Associado a [Azure-SDK-for-Python](https://github.com/Wanderson304/Azure-SDK-for
 
 5.2.1 - [AZ-104: pré-requisitos para administradores do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-administrator-prerequisites/) - OK <br>
 5.2.1 - [Maratona Entra ID](https://www.youtube.com/playlist?list=PL8wOnGMkSNmQuyjmXiQJVH_PzrnN0iPMi) - [[BASE]] - OK<br>
+5.2.7 - [AZ-104 - Formação Guilherme Maia](https://dashboard.kiwify.com.br/course/premium/c3b5e772-56d7-4a1f-a8fd-225bb038a940?mod=376e15fe-3ef3-466b-9ff6-20c9ff487eb9&sec=346d9649-d3e5-4ea0-9dfa-b123f85335fc&lesson=87c60599-3175-4843-8839-545cf0cda0ee) - Módulo 03 / Aula 03 - 00:40:00 <br>
+5.2.8 - [Desafio Construindo Um Ambiente No Microsoft Azure Do ZERO](https://loja.diogomolina.com.br/loja/produto/desafio-construindo-um-ambiente-no-microsoft-azure-do-zero/) <br>
+5.2.9 - [AZ-104 - TFTEC](https://portal.tftecprime.com.br/m/lessons/programa-de-certificacao-az104) - [[Maratonar em um final de semana]]<br>
+
+**Siga para o preparatório para** [Certificação AZ-104](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+
 5.2.2 - [AZ-104: gerenciar identidades e a governança no Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-identities-governance/) - ... <br>
 5.2.3 - [AZ-104: configurar e gerenciar redes virtuais para administradores do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-virtual-networks/) <br>
 5.2.4 - [AZ-104: implementar e gerenciar o armazenamento no Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-storage/) <br>
 5.2.5 - [AZ-104: implantar e gerenciar os recursos de computação do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-compute-resources/) <br>
 5.2.6- [AZ-104: monitorar e fazer backup de recursos do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-monitor-backup-resources/) <br>
-5.2.7 - [AZ-104 - Formação Guilherme Maia](https://dashboard.kiwify.com.br/course/premium/c3b5e772-56d7-4a1f-a8fd-225bb038a940?mod=376e15fe-3ef3-466b-9ff6-20c9ff487eb9&sec=346d9649-d3e5-4ea0-9dfa-b123f85335fc&lesson=87c60599-3175-4843-8839-545cf0cda0ee) - Módulo 03 / Aula 03 - 00:40:00 <br>
-5.2.8 - [Desafio Construindo Um Ambiente No Microsoft Azure Do ZERO](https://loja.diogomolina.com.br/loja/produto/desafio-construindo-um-ambiente-no-microsoft-azure-do-zero/) <br>
-5.2.9 - [AZ-104 - TFTEC](https://portal.tftecprime.com.br/m/lessons/programa-de-certificacao-az104) - [[Maratonar em um final de semana]]<br>
 
 **Siga para o preparatório para** [Certificação AZ-104](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
