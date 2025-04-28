@@ -6,6 +6,7 @@
 [Azure Database Migration Service](https://azure.microsoft.com/en-us/products/database-migration/) - _Migração de Banco de Dados para nuvem_<br>
 [Azure App Service Migration Assistant](https://azure.microsoft.com/en-us/products/app-service/migration-tools/) - _Migração de Aplicações Web para nuvem_<br>
 [Cloud economics](https://azure.microsoft.com/pt-br/solutions/cloud-economics) - _Melhores praticas financeira de NUvem Azure_ <br>
+[Uptime](https://uptime.is/) - Ver calculo de Uptime <br>
 
 [Preços das máquinas virtuais do Windows](https://azure.microsoft.com/pt-br/pricing/details/virtual-machines/windows/) - [[Valor de custo de VM por região ]]<br>
 [Preços das máquinas virtuais Por região](https://cloudprice.net/?sortField=name&sortOrder=false) <br>
