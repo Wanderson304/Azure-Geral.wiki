@@ -52,4 +52,8 @@ Realizar Delta no Entra ID Conect <br>
 - Realizar importação de items alterados <br>
  Start-ADSyncSyncCycle -PolicyType Delta
 
+- Realizar sincronização completa <br>
+  [[Obs:]] Use somente quando necessário <br>
+  Start-ADSyncSyncCycle -PolicyType Initial
+
 
