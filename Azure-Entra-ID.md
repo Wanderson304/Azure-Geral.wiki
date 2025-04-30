@@ -46,10 +46,10 @@ Ele guarda o Rash de senha na Nuvem e não depende o AD Local para realizar Logi
 
 Realizar Delta no Entra ID Conect <br>
 
-- Importar módulo
+- Importar módulo <br>
  Import-Module ADSync
 
-- Realizar importação de items alterados
+- Realizar importação de items alterados <br>
  Start-ADSyncSyncCycle -PolicyType Delta
 
 
