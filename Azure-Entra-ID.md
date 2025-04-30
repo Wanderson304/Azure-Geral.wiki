@@ -43,3 +43,13 @@ Associado a [Windows Server Hybrid](https://github.com/Wanderson304/Azure-Geral/
 
 O melhor modelo de sincronização é o **Password Hash Synchronization** <br>
 Ele guarda o Rash de senha na Nuvem e não depende o AD Local para realizar Login.
+
+Realizar Delta no Entra ID Conect <br>
+
+- Importar módulo
+ Import-Module ADSync
+
+- Realizar importação de items alterados
+ Start-ADSyncSyncCycle -PolicyType Delta
+
+
