@@ -11,6 +11,6 @@
 [Preços das máquinas virtuais do Windows](https://azure.microsoft.com/pt-br/pricing/details/virtual-machines/windows/) - [[Valor de custo de VM por região ]]<br>
 [Preços das máquinas virtuais Por região](https://cloudprice.net/?sortField=name&sortOrder=false) <br>
 [Azurespeed](https://www.azurespeed.com/Azure/Latency) - [[ Medir latência de regiões ]] <br>
-[Azure ARI](https://github.com/microsoft/ARI) - [Tutoprial](https://www.youtube.com/watch?v=vKk7E26b1e8) - [[Inventario de Recursos]]<br>
+[Azure ARI](https://github.com/microsoft/ARI) - [Tutoprial](https://www.youtube.com/watch?v=vKk7E26b1e8) - Inventario de Recursos (Oficial Microsoft)<br>
 [Azure Visualizer](https://www.youtube.com/watch?v=MHxTayFAMfg) - [[Criar Desenhos de ambiente automatico]] <br>
 [AzViz](https://github.com/PrateekKumarSingh/AzViz) - Gerar desenho automático de arquitetura <br>
