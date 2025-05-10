@@ -60,7 +60,7 @@ Realizar Delta no Entra ID Conect <br>
  Start-ADSyncSyncCycle -PolicyType Delta
 
 - Realizar sincronização completa <br>
-  [[Obs:]] Use somente quando necessário <br>
+  [[Obs:]] Use somente quando precisar realizar sincronização Full <br>
   Start-ADSyncSyncCycle -PolicyType Initial
 
 
