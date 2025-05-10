@@ -19,6 +19,12 @@ Associado a [Windows Server Hybrid](https://github.com/Wanderson304/Azure-Geral/
 
 **Treinamento**
 
+[Como sincronizar seu Active Directory On-premises com o Azure Active Directory](https://www.youtube.com/watch?v=Zg__xrO-2Go) <br>
+[LIVE 02 - Azure AD Connect AVANÇADO - Implementação em cenários práticos](https://www.youtube.com/watch?v=td7I0Z65uk4&t=9s) <br>
+[Live 03 - Azure SSPR - Habilitar a redefinição de senha por autoatendimento](https://www.youtube.com/watch?v=td7I0Z65uk4&t=9s) <br>
+[Azure AD Cloud Sync](https://www.youtube.com/watch?v=Mim40Cqphg4&t=1448s) <br>
+[Como sincronizar seus usuários do Entra ID com seu AD Local - Soft Match x Hard Match](https://www.youtube.com/watch?v=24xdS658G80&t=2s) <br>
+
 [Entendendo os Tipos de Licenciamento do Microsoft Entra ID](https://www.linkedin.com/pulse/entendendo-os-tipos-de-licenciamento-do-microsoft-id-nielsen-evcnf/?trackingId=PKmNmeKSSTKOTM%2BddE7Hlw%3D%3D) - [[TOP]] <br>
 [Minicurso Active Directory #06 Sincronizando o AD com o a Nuvem do Azure](https://www.youtube.com/watch?v=TXZl0_mW_28&list=PLFajyb7NamFBVdBkYsdaaEMYqjLFxR70x&index=3) <BR>
 [Como sincronizar seus usuários do Entra ID com seu AD Local - Soft Match x Hard Match](https://www.youtube.com/watch?v=24xdS658G80) <br>
