@@ -40,7 +40,7 @@ Associado a [Windows Server Hybrid](https://github.com/Wanderson304/Azure-Geral/
 [Evite a exclusão permanente de objetos no Microsoft Entra ID](https://www.youtube.com/watch?v=SmBQ7hzsRew) <br>
 [Como Realizar Revisões de Acesso com Eficiência no Microsoft Azure](https://www.youtube.com/watch?v=XM5rTX0BD4Q&t=10s) - [[TOP]]<br>
 [Autenticando suas máquinas com usuários do Entra ID](https://www.youtube.com/watch?v=bTMf6uH2RDc) <br>
-[]() <br>
+[Configurando o Microsoft Entra hybrid join](https://www.youtube.com/watch?v=IAU9uCY1f8A&list=PLfgPOcyAnrCa0zhZ9RWfzOmfurbncouk4&index=14) - [[TOP]]<br>
 
 **Outros**
 
