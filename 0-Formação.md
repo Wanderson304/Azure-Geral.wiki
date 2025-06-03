@@ -54,6 +54,8 @@ _**ROTEIRO AZ-104T00-A: Microsoft Azure Administrator**_
 
 Siga para formação de [Banco de Dados](https://github.com/Wanderson304/Azure-Databases/wiki/0---Forma%C3%A7%C3%A3o) <br>
 
+[[OBS:]] FOCO NA FORMAÇÃO DE ARQUITETO DO DIOGO MOLINA <---
+
 **Outros** <br>
 
 3.0 - [Microsoft Azure Administrator [Exam AZ-104] Full Course](https://www.youtube.com/watch?v=I1zvntPHNMk&list=PL0JNAoFXnXR-lvNum94SSYgoAfJtxspVK)  - [[Maratonar]]<br>
