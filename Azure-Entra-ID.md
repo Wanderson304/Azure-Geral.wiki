@@ -63,4 +63,7 @@ Realizar Delta no Entra ID Conect <br>
   [[Obs:]] Use somente quando precisar realizar sincronização Full <br>
   Start-ADSyncSyncCycle -PolicyType Initial
 
+**Preço**
+
+![image](https://github.com/user-attachments/assets/ebe331ac-3e44-458c-a3f6-a71bdf0f4c88)
 
