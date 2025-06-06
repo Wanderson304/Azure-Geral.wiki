@@ -36,7 +36,7 @@ Associado a [Azure-SDK-for-Python](https://github.com/Wanderson304/Azure-SDK-for
 
 5.2.1 - [AZ-104: pré-requisitos para administradores do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-administrator-prerequisites/) - OK <br>
 5.2.1 - [Maratona Entra ID](https://www.youtube.com/playlist?list=PL8wOnGMkSNmQuyjmXiQJVH_PzrnN0iPMi) - [[BASE]] - OK<br>
-5.2.7 - [AZ-104 - Formação Guilherme Maia](https://dashboard.kiwify.com.br/course/premium/c3b5e772-56d7-4a1f-a8fd-225bb038a940?mod=376e15fe-3ef3-466b-9ff6-20c9ff487eb9&sec=346d9649-d3e5-4ea0-9dfa-b123f85335fc&lesson=87c60599-3175-4843-8839-545cf0cda0ee) - Módulo 04 / Aula 05 - 1:55:00 (Decrescente)<br>
+5.2.7 - [AZ-104 - Formação Guilherme Maia](https://dashboard.kiwify.com.br/course/premium/c3b5e772-56d7-4a1f-a8fd-225bb038a940?mod=376e15fe-3ef3-466b-9ff6-20c9ff487eb9&sec=346d9649-d3e5-4ea0-9dfa-b123f85335fc&lesson=87c60599-3175-4843-8839-545cf0cda0ee) - Módulo 04 / Aula 01 - 30:00 (Decrescente)<br>
 5.2.8 - [Desafio Construindo Um Ambiente No Microsoft Azure Do ZERO](https://loja.diogomolina.com.br/loja/produto/desafio-construindo-um-ambiente-no-microsoft-azure-do-zero/) <br>
 5.2.9 - [AZ-104 - TFTEC](https://portal.tftecprime.com.br/m/lessons/programa-de-certificacao-az104) - [[Maratonar em um final de semana]]<br>
 
