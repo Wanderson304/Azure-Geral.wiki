@@ -15,3 +15,4 @@
 [Azure Visualizer](https://www.youtube.com/watch?v=MHxTayFAMfg) - [[Criar Desenhos de ambiente automatico]] <br>
 [AzViz](https://github.com/PrateekKumarSingh/AzViz) - Gerar desenho automático de arquitetura <br>
 [ldFix](https://jadsonalves.com.br/como-configurar-o-ldfix-directory-synchronization-error-remediation-tool/) - Usada para resolver problemas de integração local e entra ID<br>
+[ManagedIdentityPermissionManager](https://github.com/michaelmsonne/ManagedIdentityPermissionManager) - Verificação de acesso e identidades - Use para auditoria - [[TOP]] <br>
