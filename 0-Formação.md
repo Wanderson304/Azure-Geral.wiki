@@ -48,7 +48,7 @@ _**ROTEIRO AZ-104T00-A: Microsoft Azure Administrator**_
 5.2.3 - [AZ-104: configurar e gerenciar redes virtuais para administradores do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-virtual-networks/) <br>
 5.2.4 - [AZ-104: implementar e gerenciar o armazenamento no Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-storage/) <br>
 5.2.5 - [AZ-104: implantar e gerenciar os recursos de computação do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-manage-compute-resources/) <br>
-5.2.6- [AZ-104: monitorar e fazer backup de recursos do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-monitor-backup-resources/) <br>
+5.2.6 - [AZ-104: monitorar e fazer backup de recursos do Azure](https://learn.microsoft.com/pt-br/training/paths/az-104-monitor-backup-resources/) <br>
 
 **Siga para o preparatório para** [Certificação AZ-104](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
